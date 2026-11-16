@@ -24,10 +24,10 @@ func _physics_process(delta):
 		direction = direction.normalized()
 		# Setting the basis property will affect the rotation of the node.
 		$pivot.basis = Basis.looking_at(direction)
-		$anim_player.speed_scale = 4
-	else:
-		$anim_player.speed_scale = 1
-
+		#$anim_player.speed_scale = 4
+	##else:
+		#$anim_player.speed_scale = 1
+		
 	# Ground Velocity
 	target_velocity.x = direction.x * speed
 	target_velocity.z = direction.z * speed
