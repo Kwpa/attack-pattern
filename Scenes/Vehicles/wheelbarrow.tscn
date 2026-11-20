@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bda31pxddunds"]
+
+[ext_resource type="PackedScene" uid="uid://blnky6bmg43ia" path="res://Scenes/Vehicles/wheelbarrow_raycast_vehicle.tscn" id="1_us3y0"]
+
+[node name="wheelbarrow" type="Node3D" unique_id=364449801]
+
+[node name="wheelbarrow_raycast_vehicle" parent="." unique_id=942500931 instance=ExtResource("1_us3y0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3570392, 0)
+suspension_rest_dist = 0.2
+spring_damper = 1.0
+wheel_radius = 0.5
+engine_power = 100
+debug = true

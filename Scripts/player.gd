@@ -20,6 +20,8 @@ func _physics_process(delta):
 	var player_movement := Input.get_vector("move_left", "move_right", "move_forward", "move_backward")
 	direction = Vector3(player_movement.x, 0, player_movement.y).rotated(Vector3.UP, $outer_gimbal.rotation.y)
 	
+	Events.emit_signal("send_direction", direction)
+	
 	if direction != Vector3.ZERO:
 		direction = direction.normalized()
 		# Setting the basis property will affect the rotation of the node.

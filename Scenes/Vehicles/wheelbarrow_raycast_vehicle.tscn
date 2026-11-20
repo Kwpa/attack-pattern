@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://blnky6bmg43ia"]
+
+[ext_resource type="Script" uid="uid://drsj61go8btpi" path="res://Scripts/wheelbarrow_raycast_vehicle.gd" id="1_4d3r5"]
+[ext_resource type="Script" uid="uid://b0kasfsupvup7" path="res://Scripts/wheel_raycast.gd" id="2_ayymq"]
+[ext_resource type="Shape3D" uid="uid://dt15tfq3tigpj" path="res://Shapes/wheelbarrow_shape_1.tres" id="3_ayymq"]
+[ext_resource type="PackedScene" uid="uid://dg0gj7gboreyu" path="res://Blender/Wheelbarrow.glb" id="3_jo8mc"]
+[ext_resource type="PackedScene" uid="uid://dhjgbuxey0qio" path="res://Blender/WheelbarrowWheel.glb" id="4_82ebp"]
+
+[node name="wheelbarrow_raycast_vehicle" type="RigidBody3D" unique_id=942500931]
+mass = 13.0
+script = ExtResource("1_4d3r5")
+spring_strength = 1.5
+spring_damper = 1.25
+wheel_radius = 0.3
+engine_power = 20
+
+[node name="wheels" type="Node3D" parent="." unique_id=1604419257]
+
+[node name="wheel_raycast5" type="RayCast3D" parent="wheels" unique_id=1460361606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.193, 0.32)
+debug_shape_custom_color = Color(1, 0, 0, 1)
+script = ExtResource("2_ayymq")
+
+[node name="wheel_raycast2" type="RayCast3D" parent="wheels" unique_id=1851697354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.193, 0.32)
+debug_shape_custom_color = Color(1, 0, 0, 1)
+script = ExtResource("2_ayymq")
+
+[node name="handles" type="Node3D" parent="." unique_id=44260073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.9118824)
+
+[node name="body_col" type="CollisionShape3D" parent="." unique_id=894579209]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.501, 0)
+shape = ExtResource("3_ayymq")
+
+[node name="wheelbarrow_model" parent="." unique_id=605828702 instance=ExtResource("3_jo8mc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.9118824)
+
+[node name="wheelbarrow_wheel_model" parent="." unique_id=538355572 instance=ExtResource("4_82ebp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.9118824)

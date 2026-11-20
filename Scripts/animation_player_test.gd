@@ -1,5 +1,17 @@
 extends Node3D
 
+var run_val = 0
+@onready var anim_tree := $AnimationTree 
+
 func _ready():
-	$AnimationPlayer.play("root|idle_1")
-	print("play")
+	Events.connect("send_direction", update_run_val)
+
+
+func update_run_val(dir : Vector3):
+	run_val = dir.length()
+
+func _process(delta: float) -> void:
+	update_tree()
+
+func update_tree():
+	anim_tree["parameters/Run/blend_amount"] = run_val

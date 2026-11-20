@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bnos8jxpqff2u"]
+
+[ext_resource type="Script" uid="uid://cuere7sm2iyjo" path="res://Scenes/Vehicles/wheelbarrow_vehicle_broke.gd" id="1_ignrh"]
+[ext_resource type="PackedScene" uid="uid://dhjgbuxey0qio" path="res://Blender/WheelbarrowWheel.glb" id="1_ix8sy"]
+[ext_resource type="PackedScene" uid="uid://dg0gj7gboreyu" path="res://Blender/Wheelbarrow.glb" id="2_emnhk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kyeng"]
+size = Vector3(0.6916504, 0.73124313, 1.3522339)
+
+[node name="wheelbarrow_vehicle" type="VehicleBody3D" unique_id=1099145820]
+script = ExtResource("1_ignrh")
+
+[node name="wheel3d" type="VehicleWheel3D" parent="." unique_id=1839077777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19444275, 1.234261)
+use_as_steering = true
+wheel_radius = 0.19
+
+[node name="pivot" type="Node3D" parent="wheel3d" unique_id=551727252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.00020052493, -0.0020413399)
+
+[node name="wheel_model" parent="wheel3d/pivot" unique_id=538355572 instance=ExtResource("1_ix8sy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.19424222, -1.2322197)
+
+[node name="wheel3d2" type="VehicleWheel3D" parent="." unique_id=1747494462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3203125, 0.19444275, 0.68286943)
+use_as_traction = true
+wheel_radius = 0.19
+
+[node name="pivot" type="Node3D" parent="wheel3d2" unique_id=548478215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.00020052493, -0.0020413399)
+
+[node name="wheel_model" parent="wheel3d2/pivot" unique_id=445073647 instance=ExtResource("1_ix8sy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.19424222, -1.2322197)
+visible = false
+
+[node name="wheel3d3" type="VehicleWheel3D" parent="." unique_id=497596552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32, 0.194, 0.683)
+use_as_traction = true
+wheel_radius = 0.19
+
+[node name="pivot" type="Node3D" parent="wheel3d3" unique_id=1640810698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.00020052493, -0.0020413399)
+
+[node name="wheel_model" parent="wheel3d3/pivot" unique_id=484102943 instance=ExtResource("1_ix8sy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.19424222, -1.2322197)
+visible = false
+
+[node name="wheelbarrow_model" parent="." unique_id=605828702 instance=ExtResource("2_emnhk")]
+
+[node name="col" type="CollisionShape3D" parent="." unique_id=895644555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36367702, 0.7239979)
+shape = SubResource("BoxShape3D_kyeng")
+
+[node name="cam" type="Camera3D" parent="." unique_id=1604637435]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -2.9802322e-08, 1, -1)

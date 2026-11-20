@@ -15,8 +15,13 @@ run/main_scene="uid://bfiscgliiso23"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Events="*uid://v5agt8hndoma"
+
 [display]
 
+window/size/always_on_top=true
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
