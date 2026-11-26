@@ -1,19 +1,23 @@
 [gd_scene format=3 uid="uid://bfiscgliiso23"]
 
-[ext_resource type="PackedScene" uid="uid://bda31pxddunds" path="res://Scenes/Vehicles/wheelbarrow.tscn" id="1_bo1nx"]
+[ext_resource type="Script" uid="uid://dncy72he358ea" path="res://Scripts/speed_ramp.gd" id="1_8gbba"]
+[ext_resource type="PackedScene" uid="uid://bv8er6rkorslk" path="res://Scenes/player_wheelbarrow_joints.tscn" id="1_bo1nx"]
 [ext_resource type="Script" uid="uid://ce0nnq2bgc5wl" path="res://Scripts/free_look_camera.gd" id="2_bo1nx"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kyeng"]
-size = Vector3(100, 2, 100)
+size = Vector3(1000, 2, 1000)
 
 [sub_resource type="BoxMesh" id="BoxMesh_ugcao"]
-size = Vector3(100, 2, 100)
+size = Vector3(1000, 2, 1000)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_kyeng"]
+friction = 0.0
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bo1nx"]
-size = Vector3(5, 1, 10)
+size = Vector3(5, 1, 50)
 
 [sub_resource type="BoxMesh" id="BoxMesh_jjgbg"]
-size = Vector3(5, 1, 10)
+size = Vector3(5, 1, 50)
 
 [node name="main" type="Node3D" unique_id=758352277]
 
@@ -26,17 +30,22 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
 shape = SubResource("BoxShape3D_kyeng")
 
 [node name="mesh" type="MeshInstance3D" parent="env/ground" unique_id=2023700978]
+layers = 3
 mesh = SubResource("BoxMesh_ugcao")
 
-[node name="ground2" type="StaticBody3D" parent="env" unique_id=367654956]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, -6.490711)
+[node name="ramp" type="RigidBody3D" parent="env" unique_id=77961823]
+transform = Transform3D(1, 0, 0, 0, 0.96592575, -0.258819, 0, 0.258819, 0.96592575, 0, -1, -6.490711)
+physics_material_override = SubResource("PhysicsMaterial_kyeng")
+freeze = true
+script = ExtResource("1_8gbba")
 
-[node name="col" type="CollisionShape3D" parent="env/ground2" unique_id=760822083]
-transform = Transform3D(1, 0, 0, 0, 0.96119946, -0.27585417, 0, 0.27585417, 0.96119946, 0, 0, 0)
+[node name="col" type="CollisionShape3D" parent="env/ramp" unique_id=760822083]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0)
 shape = SubResource("BoxShape3D_bo1nx")
 
-[node name="mesh" type="MeshInstance3D" parent="env/ground2" unique_id=859637192]
-transform = Transform3D(1, 0, 0, 0, 0.9611994, -0.27585417, 0, 0.27585417, 0.9611994, 0, 0, 0)
+[node name="mesh" type="MeshInstance3D" parent="env/ramp" unique_id=859637192]
+transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0)
+layers = 3
 mesh = SubResource("BoxMesh_jjgbg")
 
 [node name="light" type="DirectionalLight3D" parent="env" unique_id=1093725824]
@@ -44,26 +53,27 @@ transform = Transform3D(-0.6569059, -0.7455348, 0.112483814, 0.60837734, -0.4359
 shadow_enabled = true
 
 [node name="CSGSphere3D" type="CSGSphere3D" parent="env" unique_id=571290364]
-transform = Transform3D(8.772084, 0, 0, 0, 3.696156, 0, 0, 0, 8.880191, 20.82816, 0, 4.2634554)
+transform = Transform3D(68.72952, 0, 0, 0, 17.770538, 0, 0, 0, 67.01308, 154.5177, 0, -40.058037)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="env/CSGSphere3D" unique_id=762895095]
 
 [node name="CSGSphere3D2" type="CSGSphere3D" parent="env" unique_id=1715884874]
-transform = Transform3D(8.772084, 0, 0, 0, 3.696156, 0, 0, 0, 8.880191, 0.2966118, 0, 27.22438)
+transform = Transform3D(68.72952, 0, 0, 0, 17.770538, 0, 0, 0, 67.01308, 26.090652, 0, 87.76942)
 
 [node name="CSGSphere3D3" type="CSGSphere3D" parent="env" unique_id=1029940667]
-transform = Transform3D(8.772084, 0, 0, 0, 3.696156, 0, 0, 0, 8.880191, -10.890557, 0, -0.4054699)
+transform = Transform3D(68.72952, 0, 0, 0, 17.770538, 0, 0, 0, 67.01308, -43.886303, 0, -66.05076)
 
 [node name="CSGSphere3D4" type="CSGSphere3D" parent="env" unique_id=209771146]
-transform = Transform3D(8.772084, 0, 0, 0, 3.696156, 0, 0, 0, 8.880191, -28.681267, 0, 24.78889)
+transform = Transform3D(68.72952, 0, 0, 0, 17.770538, 0, 0, 0, 67.01308, -155.16913, 0, 74.210625)
 
 [node name="playable_characters" type="Node" parent="." unique_id=275531727]
 
-[node name="wheelbarrow" parent="playable_characters" unique_id=364449801 instance=ExtResource("1_bo1nx")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+[node name="player_wheelbarrow_jointed" parent="playable_characters" unique_id=2118199326 instance=ExtResource("1_bo1nx")]
 
 [node name="enemies" type="Node" parent="." unique_id=29728881]
 
 [node name="cameras" type="Node" parent="." unique_id=1733279552]
 
 [node name="free_cam" type="Camera3D" parent="cameras" unique_id=1417080548]
-transform = Transform3D(-0.021934224, 0, -0.99975944, 0, 1, 0, 0.99975944, 0, -0.021934224, -3.890705, 1.1500902, -0.09118271)
+transform = Transform3D(-0.021934224, 0.30455008, -0.95224375, 0, 0.95247287, 0.3046234, 0.99975944, 0.0066816774, -0.020891752, -3.891, 3, -0.091)
 script = ExtResource("2_bo1nx")

@@ -13,7 +13,8 @@ func _physics_process(delta):
 		var collision_point = get_collision_point()
 		suspension(delta, collision_point)
 		acceleration(collision_point)
-
+		apply_z_force(collision_point)
+		#apply_x_force(delta,collision_point)
 
 func acceleration(collision_point):
 	var accel_dir = -global_basis.z
@@ -21,6 +22,37 @@ func acceleration(collision_point):
 	var point = Vector3(collision_point.x, collision_point.y * vehicle.wheel_radius, collision_point.z)
 	vehicle.apply_force(accel_dir * torque, point - vehicle.global_position)
 
+
+func get_point_velocity(point : Vector3) -> Vector3:
+	return vehicle.linear_velocity + vehicle.angular_velocity.cross(point - vehicle.global_position)
+
+
+func apply_x_force(delta, collision_point):
+	var dir :Vector3 = global_basis.x
+	var tire_world_vel := get_point_velocity(global_position)
+	var lateral_vel := dir.dot(tire_world_vel)
+	print( lateral_vel)
+	var grip = vehicle.wheel_grip
+	var desired_vel_change : float = -lateral_vel * grip
+	var x_force = desired_vel_change + delta
+	vehicle.apply_force(dir * x_force, collision_point - vehicle.global_position)
+	
+	if vehicle.debug:
+		DebugDraw3D.draw_arrow(global_position, global_position + (dir * x_force), Color.RED, 0.1, true)
+
+
+func apply_z_force(collision_point):
+	var dir: Vector3 = global_basis.z
+	var tire_world_vel = get_point_velocity(global_position)
+	var z_force = dir.dot(tire_world_vel) * vehicle.mass
+	vehicle.apply_force(-dir * z_force, collision_point - vehicle.global_position)
+	var point = Vector3(collision_point.x, collision_point.y * vehicle.wheel_radius, collision_point.z)
+	
+	if vehicle.debug:
+		DebugDraw3D.draw_arrow(point, point + (-dir * z_force * 2), Color.GREEN, 0.1, true)
+	
+	
+	
 func suspension(delta, collision_point):
 	var susp_dir = global_basis.y
 	var raycast_origin = global_position

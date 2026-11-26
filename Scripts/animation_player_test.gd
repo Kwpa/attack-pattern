@@ -5,7 +5,7 @@ var run_val = 0
 
 func _ready():
 	Events.connect("send_direction", update_run_val)
-
+	anim_tree.active = true
 
 func update_run_val(dir : Vector3):
 	run_val = dir.length()

@@ -6,10 +6,21 @@
 [ext_resource type="PackedScene" uid="uid://dg0gj7gboreyu" path="res://Blender/Wheelbarrow.glb" id="3_jo8mc"]
 [ext_resource type="PackedScene" uid="uid://dhjgbuxey0qio" path="res://Blender/WheelbarrowWheel.glb" id="4_82ebp"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_ayymq"]
+size = Vector3(0.07922363, 1.3010254, 0.08300781)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_ayymq"]
+height = 0.09667969
+radius = 0.1899414
+
 [node name="wheelbarrow_raycast_vehicle" type="RigidBody3D" unique_id=942500931]
 mass = 13.0
+gravity_scale = 0.5
+center_of_mass_mode = 1
+center_of_mass = Vector3(0, -0.1, 0.1)
+inertia = Vector3(0, 1, 0)
 script = ExtResource("1_4d3r5")
-spring_strength = 1.5
+spring_strength = 3.0
 spring_damper = 1.25
 wheel_radius = 0.3
 engine_power = 20
@@ -17,24 +28,34 @@ engine_power = 20
 [node name="wheels" type="Node3D" parent="." unique_id=1604419257]
 
 [node name="wheel_raycast5" type="RayCast3D" parent="wheels" unique_id=1460361606]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.193, 0.32)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.193, 0.32)
+target_position = Vector3(0, -0.193, 0)
 debug_shape_custom_color = Color(1, 0, 0, 1)
 script = ExtResource("2_ayymq")
 
-[node name="wheel_raycast2" type="RayCast3D" parent="wheels" unique_id=1851697354]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.193, 0.32)
-debug_shape_custom_color = Color(1, 0, 0, 1)
-script = ExtResource("2_ayymq")
+[node name="pivot" type="Node3D" parent="wheels/wheel_raycast5" unique_id=2089052551]
 
 [node name="handles" type="Node3D" parent="." unique_id=44260073]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.9118824)
 
 [node name="body_col" type="CollisionShape3D" parent="." unique_id=894579209]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.501, 0)
+transform = Transform3D(1, 0, 0, 0, -0.38891667, -0.92127293, 0, 0.92127293, -0.38891667, 0, 0.45107546, -0.27015072)
+shape = SubResource("BoxShape3D_ayymq")
+
+[node name="wheel_col" type="CollisionShape3D" parent="." unique_id=1379604057]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0.193, 0.322)
+shape = SubResource("CylinderShape3D_ayymq")
+
+[node name="leg_col_L" type="CollisionShape3D" parent="." unique_id=1313380091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.198, 0.169, -0.27)
+shape = ExtResource("3_ayymq")
+
+[node name="leg_col_R" type="CollisionShape3D" parent="." unique_id=1771105039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19835535, 0.169, -0.27)
 shape = ExtResource("3_ayymq")
 
 [node name="wheelbarrow_model" parent="." unique_id=605828702 instance=ExtResource("3_jo8mc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.9118824)
 
 [node name="wheelbarrow_wheel_model" parent="." unique_id=538355572 instance=ExtResource("4_82ebp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.9118824)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.91188234)
