@@ -9,7 +9,8 @@ extends CharacterBody3D
 var target_velocity = Vector3.ZERO
 
 @export var can_player_move: bool = false
-
+var last_dir
+var set_last_dir := false
 @export var debug := false
 
 @export_group("Foot IK")
@@ -34,6 +35,7 @@ var inactive_ik_influence: float = 0.0
 var last_offset_l: float = 0.0
 var last_offset_r: float = 0.0
 
+
 # Foot Rotation
 @export_group("Foot rotation")
 @export var rotate_foot_active: bool = true
@@ -50,14 +52,31 @@ var last_offset_r: float = 0.0
 @export var left_foot_rotate_offset: Vector3 = Vector3(1, 0, 0)
 @export var right_foot_rotate_offset: Vector3 = Vector3(-5, 5, 0)
 
+var cam_starting_rotation : Vector2 = Vector2(0.0,0.0)
+
+func add_camera_rotation(cam_rotation : Vector2, delta):
+	$outer_gimbal.rotate_object_local(Vector3.UP, cam_rotation.x * 1 * delta)
+	cam_rotation = Vector2(cam_rotation.x, -cam_rotation.y) if invert_y else Vector2(cam_rotation.x, cam_rotation.y)
+	$outer_gimbal/inner_gimbal.rotate_object_local(Vector3.RIGHT, cam_rotation.y * 1 * delta)
+
+
+func tween_cam_rotation(degrees : Vector3):
+	$outer_gimbal.rotation_degrees = degrees
+
+
+func set_camera_rotation():
+	set_last_dir = true
+	var tween = create_tween()
+	tween.tween_method(tween_cam_rotation,$outer_gimbal.rotation_degrees, Vector3(0, $pivot.rotation_degrees.y,0), 0.4)
+	await tween.finished
+	set_last_dir = false
 
 func _physics_process(delta):
 	var direction = Vector3.ZERO
 
-	var cam_rotation := Input.get_vector("cam_rotate_x_left", "cam_rotate_x_right", "cam_rotate_y_up", "cam_rotate_y_down")
-	$outer_gimbal.rotate_object_local(Vector3.UP, cam_rotation.x * 1 * delta)
-	cam_rotation = Vector2(cam_rotation.x, -cam_rotation.y) if invert_y else Vector2(cam_rotation.x, cam_rotation.y)
-	$outer_gimbal/inner_gimbal.rotate_object_local(Vector3.RIGHT, cam_rotation.y * 1 * delta)
+	if set_last_dir == false:
+		var cam_rotation := Input.get_vector("cam_rotate_x_left", "cam_rotate_x_right", "cam_rotate_y_up", "cam_rotate_y_down")
+		add_camera_rotation(cam_rotation, delta)
 
 	var player_movement := Input.get_vector("move_left", "move_right", "move_forward", "move_backward")
 	direction = Vector3(player_movement.x, 0, player_movement.y).rotated(Vector3.UP, $outer_gimbal.rotation.y)
@@ -104,7 +123,14 @@ func _physics_process(delta):
 	if debug:
 		DebugDraw3D.draw_sphere($pins/character_pin.global_position,0.1)
 		DebugDraw3D.draw_sphere($pins/wheelbarrow_pin.global_position,0.1)
-	
+		
+	last_dir = direction
+
+func _process(delta) -> void:
+	if Input.is_action_just_pressed("reset_view"):
+		print("done") 
+		set_last_dir = true
+		set_camera_rotation()
 
 func handle_leg_ik(delta: float) -> void:
 	var should_ik_be_active: bool = is_on_floor() and (ik_is_enabled or !can_player_move)
