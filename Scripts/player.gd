@@ -11,6 +11,10 @@ var target_velocity = Vector3.ZERO
 @export var can_player_move: bool = false
 var last_dir
 var set_last_dir := false
+
+var extra_force :Vector3
+var apply_extra_force := false
+
 @export var debug := false
 
 @export_group("Foot IK")
@@ -107,6 +111,8 @@ func _physics_process(delta):
 		target_velocity.y = target_velocity.y - (fall_acceleration * delta)
 
 	# Moving the Character
+	if apply_extra_force:
+		target_velocity = velocity.move_toward(speed*extra_force, delta)
 	velocity = target_velocity
 	move_and_slide()
 	

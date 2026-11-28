@@ -11,6 +11,7 @@ wall_min_slide_angle = 0.0
 floor_max_angle = 1.3491396
 script = ExtResource("1_ys3e8")
 speed = 20
+fall_acceleration = 10
 invert_y = true
 visual_for_IK = NodePath("pivot/models/ManCharacterAnimations5")
 ik_leg_left = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l")
