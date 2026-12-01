@@ -7,11 +7,14 @@
 height = 1.7011719
 
 [node name="player_wheelbarrow_jointed" type="CharacterBody3D" unique_id=2118199326 node_paths=PackedStringArray("visual_for_IK", "ik_leg_left", "ik_leg_right", "ray_leg_left_front", "ray_leg_left_back", "ray_leg_right_front", "ray_leg_right_back", "target_leg_left", "target_leg_right", "copy_left_foot", "copy_right_foot", "copy_rotate_left", "copy_rotate_right", "ray_foot_left_front", "ray_foot_left_back", "ray_foot_right_front", "ray_foot_right_back")]
+axis_lock_angular_x = true
+axis_lock_angular_y = true
+axis_lock_angular_z = true
 wall_min_slide_angle = 0.0
 floor_max_angle = 1.3491396
 script = ExtResource("1_ys3e8")
 speed = 20
-fall_acceleration = 10
+fall_acceleration = 2
 invert_y = true
 visual_for_IK = NodePath("pivot/models/ManCharacterAnimations5")
 ik_leg_left = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l")
@@ -48,7 +51,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0
 
 [node name="ManCharacterAnimations5" parent="pivot/models" unique_id=885495288 instance=ExtResource("2_6rdym")]
 
-[node name="Skeleton3D" parent="pivot/models/ManCharacterAnimations5/root" parent_id_path=PackedInt32Array(885495288, 219310003) index="0" unique_id=199525208]
+[node name="Skeleton3D" parent="pivot/models/ManCharacterAnimations5/root" parent_id_path=PackedInt32Array(885495288, 1864280681) index="0" unique_id=1305012135]
 bones/0/position = Vector3(-9.529257e-13, 64.86854, -0.5518446)
 bones/6/rotation = Quaternion(-0.500154, 0.19957869, -0.14358559, 0.8302997)
 bones/7/rotation = Quaternion(-2.8192323e-06, -7.32985e-07, -0.6685732, 0.7436464)
@@ -170,6 +173,7 @@ shape = SubResource("CapsuleShape3D_xems5")
 disabled = true
 
 [node name="pins" type="Node3D" parent="." unique_id=1757171678]
+visible = false
 
 [node name="character_pin" type="Node3D" parent="pins" unique_id=508588323]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.840956e-08, 0.8885007, 0.15130866)

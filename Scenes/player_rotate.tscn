@@ -1,0 +1,183 @@
+[gd_scene format=3 uid="uid://c3vppcdu10xyu"]
+
+[ext_resource type="Script" uid="uid://c60ws15flpwi8" path="res://Scripts/player.gd" id="1_00he6"]
+[ext_resource type="PackedScene" uid="uid://xyxpu5nem8wm" path="res://Scenes/man_character_animations_glb.tscn" id="2_84lrc"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xems5"]
+height = 1.7011719
+
+[node name="player_wheelbarrow_jointed" type="CharacterBody3D" unique_id=2118199326 node_paths=PackedStringArray("visual_for_IK", "ik_leg_left", "ik_leg_right", "ray_leg_left_front", "ray_leg_left_back", "ray_leg_right_front", "ray_leg_right_back", "target_leg_left", "target_leg_right", "copy_left_foot", "copy_right_foot", "copy_rotate_left", "copy_rotate_right", "ray_foot_left_front", "ray_foot_left_back", "ray_foot_right_front", "ray_foot_right_back")]
+axis_lock_angular_x = true
+axis_lock_angular_y = true
+axis_lock_angular_z = true
+wall_min_slide_angle = 0.0
+floor_max_angle = 0.6981317
+script = ExtResource("1_00he6")
+speed = 20
+fall_acceleration = 2
+invert_y = true
+visual_for_IK = NodePath("pivot/models/ManCharacterAnimations5")
+ik_leg_left = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l")
+ik_leg_right = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_r")
+ray_leg_left_front = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l/foot_ik_ray_l_front")
+ray_leg_left_back = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l/foot_ik_ray_l_back")
+ray_leg_right_front = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_r/foot_ik_ray_r_front")
+ray_leg_right_back = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_r/foot_ik_ray_r_back")
+target_leg_left = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l/foot_target_l")
+target_leg_right = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_r/foot_target_r")
+rotate_foot_active = false
+copy_left_foot = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/copy_trans_l")
+copy_right_foot = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/copy_trans_r")
+copy_rotate_left = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l/foot_target_l")
+copy_rotate_right = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_r/foot_target_r")
+ray_foot_left_front = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l/foot_ik_ray_l_front")
+ray_foot_left_back = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l/foot_ik_ray_l_back")
+ray_foot_right_front = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_r/foot_ik_ray_r_front")
+ray_foot_right_back = NodePath("pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_r/foot_ik_ray_r_back")
+left_foot_rotate_offset = Vector3(-6.525, 17.05, -11.92)
+
+[node name="outer_gimbal" type="Node3D" parent="." unique_id=781510668]
+transform = Transform3D(1, 8.881784e-16, 0, 8.881784e-16, 1, 0, -8.881784e-16, 0, 1, 3.5527137e-15, 0, 0)
+
+[node name="inner_gimbal" type="Node3D" parent="outer_gimbal" unique_id=1390874202]
+
+[node name="cam" type="Camera3D" parent="outer_gimbal/inner_gimbal" unique_id=1756345951]
+transform = Transform3D(1, 4.371139e-08, 1.1712432e-08, -4.371139e-08, 0.8660254, 0.5, 1.1712431e-08, -0.5, 0.8660254, -6.0512e-15, 2.8130453, 2.4679525)
+
+[node name="pivot" type="Node3D" parent="." unique_id=1520988352]
+
+[node name="models" type="Node3D" parent="pivot" unique_id=388286972]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="ManCharacterAnimations5" parent="pivot/models" unique_id=885495288 instance=ExtResource("2_84lrc")]
+
+[node name="Skeleton3D" parent="pivot/models/ManCharacterAnimations5/root" parent_id_path=PackedInt32Array(885495288, 1864280681) index="0" unique_id=1305012135]
+bones/0/position = Vector3(-9.529257e-13, 64.86854, -0.5518446)
+bones/6/rotation = Quaternion(-0.500154, 0.19957869, -0.14358559, 0.8302997)
+bones/7/rotation = Quaternion(-2.8192323e-06, -7.32985e-07, -0.6685732, 0.7436464)
+bones/8/position = Vector3(0.34702733, 26.124613, 0.428452)
+bones/8/rotation = Quaternion(-0.010725573, -0.18217112, -0.06862425, 0.9808106)
+bones/25/rotation = Quaternion(-0.4699768, -0.22410001, 0.16725756, 0.8372132)
+bones/26/rotation = Quaternion(-3.5820883e-06, 9.771579e-07, 0.6655108, 0.7463883)
+bones/27/position = Vector3(-0.43621138, 25.710056, 0.28093734)
+bones/27/rotation = Quaternion(0.03065553, 0.21234131, 0.09618219, 0.97196734)
+bones/43/rotation = Quaternion(0.7597403, 0.36251342, 0.53498524, 0.071898915)
+bones/44/rotation = Quaternion(-3.1587277e-07, -1.38526115e-08, 0.70856655, 0.7056441)
+bones/45/position = Vector3(0.64793915, 41.112972, 0.2573922)
+bones/45/rotation = Quaternion(0.52132267, 0.42829937, -0.6506931, 0.34839758)
+bones/48/rotation = Quaternion(0.7329448, -0.36636913, -0.5710228, 0.04998523)
+bones/49/rotation = Quaternion(6.273454e-07, 9.138691e-08, -0.68121916, 0.73207957)
+bones/50/position = Vector3(-0.2533683, 40.816402, 0.5179702)
+bones/50/rotation = Quaternion(0.46165687, -0.39338547, 0.676244, 0.4181086)
+
+[node name="foot_ik_l" type="TwoBoneIK3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D" index="5" unique_id=1889242111]
+transform = Transform3D(0.9342009, 0, 0.35674727, 0, 1, 0, -0.35674727, 0, 0.9342009, 22.393028, 8.967589, -11.20909)
+setting_count = 1
+settings/0/target_node = NodePath("foot_target_l")
+settings/0/pole_node = NodePath("foot_pole_l")
+settings/0/root_bone_name = "thigh_stretch.l"
+settings/0/root_bone = 43
+settings/0/middle_bone_name = "leg_stretch.l"
+settings/0/middle_bone = 44
+settings/0/pole_direction = 0
+settings/0/end_bone_name = "foot.l"
+settings/0/end_bone = 45
+settings/0/use_virtual_end = false
+settings/0/extend_end_bone = false
+
+[node name="foot_target_l" type="Marker3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l" unique_id=207099878]
+
+[node name="foot_pole_l" type="Marker3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l" unique_id=1440778965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.15103e-06, 35.611702, 47.482254)
+
+[node name="foot_ik_ray_l_front" type="RayCast3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l" unique_id=1586562267]
+transform = Transform3D(0.99999994, 0, 2.9802322e-08, 0, 0.9999999, 0, -2.9802322e-08, 0, 0.99999994, 5.3629665, 36.539085, 16.930937)
+target_position = Vector3(0, -200, 0)
+collide_with_areas = true
+
+[node name="foot_ik_ray_l_back" type="RayCast3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_l" unique_id=975523035]
+transform = Transform3D(0.99999994, 0, 2.9802322e-08, 0, 0.9999999, 0, -2.9802322e-08, 0, 0.99999994, 5.3629684, 36.539085, 4.318465)
+target_position = Vector3(0, -200, 0)
+collide_with_areas = true
+
+[node name="foot_ik_r" type="TwoBoneIK3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D" index="6" unique_id=1741471063]
+transform = Transform3D(0.9342044, 0, -0.35673797, 0, 1, 0, 0.35673797, 0, 0.9342044, -27.801956, 8.892821, -11.418964)
+setting_count = 1
+settings/0/target_node = NodePath("foot_target_r")
+settings/0/pole_node = NodePath("foot_pole_r")
+settings/0/root_bone_name = "thigh_stretch.r"
+settings/0/root_bone = 48
+settings/0/middle_bone_name = "leg_stretch.r"
+settings/0/middle_bone = 49
+settings/0/pole_direction = 0
+settings/0/end_bone_name = "foot.r"
+settings/0/end_bone = 50
+settings/0/use_virtual_end = false
+settings/0/extend_end_bone = false
+
+[node name="foot_target_r" type="Marker3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_r" unique_id=986394425]
+
+[node name="foot_pole_r" type="Marker3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_r" unique_id=1671030643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.074779, 35.611702, 47.482254)
+
+[node name="foot_ik_ray_r_front" type="RayCast3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_r" unique_id=1848823185]
+transform = Transform3D(0.99999994, 0, 2.9802322e-08, 0, 0.9999999, 0, -2.9802322e-08, 0, 0.99999994, -5.3628273, 36.539085, 16.930883)
+target_position = Vector3(0, -200, 0)
+collide_with_areas = true
+
+[node name="foot_ik_ray_r_back" type="RayCast3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/foot_ik_r" unique_id=1426785104]
+transform = Transform3D(0.99999994, 0, 2.9802322e-08, 0, 0.9999999, 0, -2.9802322e-08, 0, 0.99999994, -5.3628273, 36.539085, 4.31841)
+target_position = Vector3(0, -200, 0)
+collide_with_areas = true
+
+[node name="copy_trans_l" type="CopyTransformModifier3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D" index="7" unique_id=988576730]
+transform = Transform3D(1, -2.0062457e-07, 1.673519e-07, 6.489086e-08, -0.42975277, -0.9029466, 2.530732e-07, 0.9029466, -0.42975277, 0, 0, 0)
+setting_count = 1
+settings/0/amount = 1.0
+settings/0/apply_bone_name = "foot.l"
+settings/0/apply_bone = 45
+settings/0/reference_type = 1
+settings/0/reference_node = NodePath("../foot_ik_l/foot_target_l")
+settings/0/copy = 2
+settings/0/axes = 5
+settings/0/invert = 5
+settings/0/additive = true
+
+[node name="copy_trans_r" type="CopyTransformModifier3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D" index="8" unique_id=1579822564]
+setting_count = 1
+settings/0/amount = 0.38
+settings/0/apply_bone_name = "foot.r"
+settings/0/apply_bone = 50
+settings/0/reference_type = 1
+settings/0/reference_node = NodePath("../foot_ik_r/foot_target_r")
+settings/0/copy = 2
+settings/0/axes = 1
+settings/0/invert = 0
+settings/0/additive = true
+
+[node name="WheelbarrowWheel" parent="pivot/models/ManCharacterAnimations5" index="4" unique_id=538355572]
+visible = false
+
+[node name="Wheelbarrow" parent="pivot/models/ManCharacterAnimations5" index="5" unique_id=605828702]
+visible = false
+
+[node name="handle_marker_l" type="Marker3D" parent="pivot/models/ManCharacterAnimations5/Wheelbarrow" index="1" unique_id=1024503030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2850473, 0.6983883, 0.10281432)
+gizmo_extents = 0.3
+
+[node name="handle_marker_r" type="Marker3D" parent="pivot/models/ManCharacterAnimations5/Wheelbarrow" index="2" unique_id=1771841239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.285, 0.698, 0.103)
+gizmo_extents = 0.3
+
+[node name="character_capsule" type="CollisionShape3D" parent="." unique_id=1715605026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.889, 0)
+shape = SubResource("CapsuleShape3D_xems5")
+
+[node name="pins" type="Node3D" parent="." unique_id=1757171678]
+
+[node name="character_pin" type="Node3D" parent="pins" unique_id=508588323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.840956e-08, 0.8885007, 0.15130866)
+
+[editable path="pivot/models/ManCharacterAnimations5"]
+[editable path="pivot/models/ManCharacterAnimations5/WheelbarrowWheel"]
+[editable path="pivot/models/ManCharacterAnimations5/Wheelbarrow"]

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bh2nlyfxrv1ke"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_63tbk"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_63tbk"]
+
+[node name="ball" type="RigidBody3D" unique_id=640176452]
+
+[node name="ball_mesh" type="MeshInstance3D" parent="." unique_id=288799828]
+mesh = SubResource("SphereMesh_63tbk")
+
+[node name="ball_col" type="CollisionShape3D" parent="." unique_id=1199670573]
+shape = SubResource("SphereShape3D_63tbk")

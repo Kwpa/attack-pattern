@@ -9,11 +9,13 @@ extends CharacterBody3D
 var target_velocity = Vector3.ZERO
 
 @export var can_player_move: bool = false
-var last_dir
+var last_dir := Vector3.ZERO
 var set_last_dir := false
 
 var extra_force :Vector3
 var apply_extra_force := false
+
+@export var push_force := 80.00
 
 @export var debug := false
 
@@ -97,17 +99,25 @@ func _physics_process(delta):
 		direction = direction.normalized()
 		# Setting the basis property will affect the rotation of the node.
 		$pivot.basis = Basis.looking_at(direction)
-		$pins.basis = Basis.looking_at(direction)
+		DebugDraw3D.draw_arrow($pivot.global_position + Vector3(0,0.3,0), $pivot.global_position + Vector3(0,0.3,0) + $pivot.basis.z * -1.0)
+		
+		#$pins.basis = Basis.looking_at(direction)
 		#$anim_player.speed_scale = 4
 	##else:
 		#$anim_player.speed_scale = 1
 		
-	# Ground Velocity
-	target_velocity.x = direction.x * speed
-	target_velocity.z = direction.z * speed
-
+	# Ground Velocity 
+	if is_on_floor():
+		target_velocity.x = direction.x * speed
+		target_velocity.z = direction.z * speed
+		last_dir = direction
+	else:
+		if last_dir != Vector3.ZERO:
+			target_velocity.x = last_dir.x * speed
+			target_velocity.z = last_dir.z * speed
+			
 	# Vertical Velocity
-	if not is_on_floor(): # If in the air, fall towards the floor. Literally gravity
+	if not is_on_floor(): # If in the air, fall towards the floor and maintain previous velocity. Literally gravity
 		target_velocity.y = target_velocity.y - (fall_acceleration * delta)
 
 	# Moving the Character
@@ -116,12 +126,23 @@ func _physics_process(delta):
 	velocity = target_velocity
 	move_and_slide()
 	
-	$pivot.rotation.x = PI / 6 * velocity.y
-	$pins.rotation.x = PI / 6 * velocity.y 
-	$character_capsule.global_position = $pins/character_pin.global_position
-	$character_capsule.global_rotation = $pins/character_pin.global_rotation
-	$wheelbarrow_capsule.global_position = $pins/wheelbarrow_pin.global_position
-	$wheelbarrow_capsule.global_rotation = $pins/wheelbarrow_pin.global_rotation
+	
+	# Push things
+	for i in get_slide_collision_count():
+		var collision = get_slide_collision(i)
+		var collider = collision.get_collider()
+		print(collider.name)
+		if collider is RigidBody3D:
+			collider.apply_central_impulse(-collision.get_normal() * push_force)
+		if collider.name == "ramp":
+			var c = get_floor_normal()
+	
+	#$pivot.rotation.x = PI / 6 * velocity.y
+	#$pins.rotation.x = PI / 6 * velocity.y 
+	#$character_capsule.global_position = $pins/character_pin.global_position
+	#$character_capsule.global_rotation = $pins/character_pin.global_rotation
+	#$wheelbarrow_capsule.global_position = $pins/wheelbarrow_pin.global_position
+	#$wheelbarrow_capsule.global_rotation = $pins/wheelbarrow_pin.global_rotation
 	
 	handle_leg_ik(delta)
 	handle_foot_rotation(delta)
@@ -130,7 +151,7 @@ func _physics_process(delta):
 		DebugDraw3D.draw_sphere($pins/character_pin.global_position,0.1)
 		DebugDraw3D.draw_sphere($pins/wheelbarrow_pin.global_position,0.1)
 		
-	last_dir = direction
+	
 
 func _process(delta) -> void:
 	if Input.is_action_just_pressed("reset_view"):

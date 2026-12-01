@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://bfiscgliiso23"]
 
 [ext_resource type="Script" uid="uid://dncy72he358ea" path="res://Scripts/speed_ramp.gd" id="1_8gbba"]
-[ext_resource type="PackedScene" uid="uid://bvtd3jyicqojs" path="res://Scenes/player_impulse.tscn" id="2_8gbba"]
+[ext_resource type="PackedScene" uid="uid://c3vppcdu10xyu" path="res://Scenes/player_rotate.tscn" id="2_8gbba"]
 [ext_resource type="Script" uid="uid://ce0nnq2bgc5wl" path="res://Scripts/free_look_camera.gd" id="2_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://bh2nlyfxrv1ke" path="res://Scenes/ball.tscn" id="4_jjvhh"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kyeng"]
 size = Vector3(1000, 2, 1000)
@@ -37,7 +38,7 @@ layers = 3
 mesh = SubResource("BoxMesh_ugcao")
 
 [node name="ramp" type="RigidBody3D" parent="env" unique_id=77961823]
-transform = Transform3D(1, 0, 0, 0, 0.96592575, -0.258819, 0, 0.258819, 0.96592575, 0, -1, -6.490711)
+transform = Transform3D(1, 0, 0, 0, 0.86602527, -0.49999994, 0, 0.49999994, 0.86602527, 0, -1, -6.490711)
 physics_material_override = SubResource("PhysicsMaterial_kyeng")
 freeze = true
 
@@ -54,8 +55,33 @@ mesh = SubResource("BoxMesh_jjgbg")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.809901)
 script = ExtResource("1_8gbba")
 force = 4.0
+disabled = true
 
 [node name="area_force_col" type="CollisionShape3D" parent="env/ramp/area" unique_id=1844849371]
+transform = Transform3D(1, 0, 0, 0, 1.0000012, 2.9802322e-08, 0, -2.9802322e-08, 1.0000012, 0, 1.6203647, -1.9073486e-06)
+shape = SubResource("BoxShape3D_ugcao")
+
+[node name="ramp2" type="RigidBody3D" parent="env" unique_id=163804829]
+transform = Transform3D(1, 0, 0, 0, 0.86602527, -0.49999994, 0, 0.49999994, 0.86602527, 0, 3.8651896, -19.239096)
+physics_material_override = SubResource("PhysicsMaterial_kyeng")
+freeze = true
+
+[node name="col" type="CollisionShape3D" parent="env/ramp2" unique_id=1080858020]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0)
+shape = SubResource("BoxShape3D_bo1nx")
+
+[node name="mesh" type="MeshInstance3D" parent="env/ramp2" unique_id=2086554969]
+transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0)
+layers = 3
+mesh = SubResource("BoxMesh_jjgbg")
+
+[node name="area" type="Area3D" parent="env/ramp2" unique_id=874733927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.809901)
+script = ExtResource("1_8gbba")
+force = 4.0
+disabled = true
+
+[node name="area_force_col" type="CollisionShape3D" parent="env/ramp2/area" unique_id=1205139395]
 transform = Transform3D(1, 0, 0, 0, 1.0000012, 2.9802322e-08, 0, -2.9802322e-08, 1.0000012, 0, 1.6203647, -1.9073486e-06)
 shape = SubResource("BoxShape3D_ugcao")
 
@@ -77,8 +103,8 @@ transform = Transform3D(68.72952, 0, 0, 0, 17.770538, 0, 0, 0, 67.01308, -155.16
 
 [node name="playable_characters" type="Node" parent="." unique_id=275531727]
 
-[node name="player_impulse" parent="playable_characters" unique_id=1146845605 instance=ExtResource("2_8gbba")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.8358622, 0)
+[node name="player_wheelbarrow_jointed" parent="playable_characters" unique_id=2118199326 instance=ExtResource("2_8gbba")]
+push_force = 10.0
 
 [node name="enemies" type="Node" parent="." unique_id=29728881]
 
@@ -88,5 +114,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.8358622, 0)
 transform = Transform3D(-0.021934224, 0.30455008, -0.95224375, 0, 0.95247287, 0.3046234, 0.99975944, 0.0066816774, -0.020891752, -3.891, 3, -0.091)
 script = ExtResource("2_bo1nx")
 
+[node name="items" type="Node" parent="." unique_id=1841722751]
+
+[node name="ball" parent="items" unique_id=640176452 instance=ExtResource("4_jjvhh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9981453, -9.317583)
+
 [connection signal="body_entered" from="env/ramp/area" to="env/ramp/area" method="_on_body_entered"]
 [connection signal="body_exited" from="env/ramp/area" to="env/ramp/area" method="_on_body_exited"]
+[connection signal="body_entered" from="env/ramp2/area" to="env/ramp2/area" method="_on_body_entered"]
+[connection signal="body_exited" from="env/ramp2/area" to="env/ramp2/area" method="_on_body_exited"]
