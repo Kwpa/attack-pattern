@@ -95,16 +95,28 @@ func _physics_process(delta):
 	
 	Events.emit_signal("send_direction", direction)
 	
+	var slope_modify = 0.0
+	
+	if is_on_floor():
+		var normal = get_floor_normal()
+		var up = Vector3.UP
+		var right = normal.cross(up)
+		var slope = right.cross(normal)
+		DebugDraw3D.draw_arrow(global_position + Vector3(0,0.3,0), global_position + Vector3(0,0.3,0) + slope * 1.0)
+		slope_modify = rad_to_deg(acos(normal.dot(up)))
+
 	if direction != Vector3.ZERO:
 		direction = direction.normalized()
 		# Setting the basis property will affect the rotation of the node.
 		$pivot.basis = Basis.looking_at(direction)
-		DebugDraw3D.draw_arrow($pivot.global_position + Vector3(0,0.3,0), $pivot.global_position + Vector3(0,0.3,0) + $pivot.basis.z * -1.0)
+		#DebugDraw3D.draw_arrow($pivot.global_position + Vector3(0,0.3,0), $pivot.global_position + Vector3(0,0.3,0) + $pivot.basis.z * -1.0)
 		
 		#$pins.basis = Basis.looking_at(direction)
 		#$anim_player.speed_scale = 4
 	##else:
 		#$anim_player.speed_scale = 1
+	
+	$pivot.rotation_degrees.x = slope_modify
 		
 	# Ground Velocity 
 	if is_on_floor():
