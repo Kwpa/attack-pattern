@@ -3,10 +3,163 @@
 [ext_resource type="Script" uid="uid://c60ws15flpwi8" path="res://Scripts/player.gd" id="1_00he6"]
 [ext_resource type="PackedScene" uid="uid://xyxpu5nem8wm" path="res://Scenes/man_character_animations_glb.tscn" id="2_84lrc"]
 
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_00he6"]
+radius = 2.329653
+height = 23.29653
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_84lrc"]
+radius = 2.3224053
+height = 23.224054
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1gkgk"]
+radius = 2.3224254
+height = 23.224255
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_n1xt3"]
+radius = 0.61196405
+height = 6.1196404
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_frw52"]
+radius = 1.5200887
+height = 15.200887
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vdexl"]
+radius = 2.5697618
+height = 25.697617
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ylkuf"]
+radius = 2.604886
+height = 26.04886
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lhlm3"]
+radius = 1.3004768
+height = 13.004768
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ujtmk"]
+radius = 0.3408998
+height = 3.408998
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_u1dnu"]
+radius = 0.30690527
+height = 3.0690527
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ntr8x"]
+radius = 0.36568013
+height = 3.6568012
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g0b72"]
+radius = 0.31222105
+height = 3.1222105
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lih7m"]
+radius = 0.24513619
+height = 2.451362
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ipjap"]
+radius = 0.21515591
+height = 2.151559
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mabw3"]
+radius = 0.34797376
+height = 3.4797378
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_pgviq"]
+radius = 0.28980502
+height = 2.8980503
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kc0h1"]
+radius = 0.56792074
+height = 5.6792073
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3j4ko"]
+radius = 0.29184246
+height = 2.9184246
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_yokst"]
+radius = 1.5200889
+height = 15.200889
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_u2wqx"]
+radius = 2.5697618
+height = 25.697617
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_eq6du"]
+radius = 2.6048894
+height = 26.048893
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_cjdrv"]
+radius = 1.3004738
+height = 13.004738
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_264eg"]
+radius = 0.3408992
+height = 3.408992
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3xe2y"]
+radius = 0.30690598
+height = 3.0690598
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4fjic"]
+radius = 0.3656813
+height = 3.656813
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_flu7t"]
+radius = 0.31222108
+height = 3.1222107
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_o43hn"]
+radius = 0.2451385
+height = 2.451385
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_k5uj1"]
+radius = 0.21515462
+height = 2.1515462
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_5646l"]
+radius = 0.34797603
+height = 3.4797604
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_uvbde"]
+radius = 0.2898051
+height = 2.8980513
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_j48r5"]
+radius = 0.56792
+height = 5.6792
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_retvj"]
+radius = 0.29184356
+height = 2.9184356
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_41fi7"]
+radius = 4.085269
+height = 40.852688
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_coes1"]
+radius = 4.08916
+height = 40.8916
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_p8xoi"]
+radius = 1.7641125
+height = 17.641125
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_niqah"]
+radius = 4.0852675
+height = 40.852676
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_pqvsn"]
+radius = 4.0891557
+height = 40.891556
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xaf88"]
+radius = 1.7641122
+height = 17.641123
+
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xems5"]
 height = 1.7011719
 
 [node name="player_wheelbarrow_jointed" type="CharacterBody3D" unique_id=2118199326 node_paths=PackedStringArray("visual_for_IK", "ik_leg_left", "ik_leg_right", "ray_leg_left_front", "ray_leg_left_back", "ray_leg_right_front", "ray_leg_right_back", "target_leg_left", "target_leg_right", "copy_left_foot", "copy_right_foot", "copy_rotate_left", "copy_rotate_right", "ray_foot_left_front", "ray_foot_left_back", "ray_foot_right_front", "ray_foot_right_back")]
+collision_layer = 4
 axis_lock_angular_x = true
 axis_lock_angular_y = true
 axis_lock_angular_z = true
@@ -51,7 +204,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0
 
 [node name="ManCharacterAnimations5" parent="pivot/models" unique_id=885495288 instance=ExtResource("2_84lrc")]
 
-[node name="Skeleton3D" parent="pivot/models/ManCharacterAnimations5/root" parent_id_path=PackedInt32Array(885495288, 1864280681) index="0" unique_id=1305012135]
+[node name="Skeleton3D" parent="pivot/models/ManCharacterAnimations5/root" parent_id_path=PackedInt32Array(885495288, 219310003) index="0" unique_id=199525208]
 bones/0/position = Vector3(-9.529257e-13, 64.86854, -0.5518446)
 bones/6/rotation = Quaternion(-0.500154, 0.19957869, -0.14358559, 0.8302997)
 bones/7/rotation = Quaternion(-2.8192323e-06, -7.32985e-07, -0.6685732, 0.7436464)
@@ -155,6 +308,731 @@ settings/0/axes = 1
 settings/0/invert = 0
 settings/0/additive = true
 
+[node name="PhysicalBoneSimulator3D" type="PhysicalBoneSimulator3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D" index="9" unique_id=383469249]
+active = false
+
+[node name="Physical Bone root_x" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=2122191143 groups=["bones"]]
+transform = Transform3D(100, -0.000411471, -4.4465425e-05, 4.1073e-11, 10.743913, -99.421165, 0.0004138666, 99.421165, 10.743913, 5.1021534e-06, 76.44937, -1.803324)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.7294615e-10, 9.313226e-10, 0.116482645)
+body_offset = Transform3D(100, 0.00029095286, 3.1441712e-05, -7.806256e-18, 10.743911, -99.421165, -0.0002926469, 99.421165, 10.743911, -3.7397094e-06, 11.580841, -1.2514794)
+gravity_scale = 0.326
+bone_name = "root.x"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone root_x" unique_id=1713153357 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -4.3711387e-10, 0.01, 0, -0.01, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_00he6")
+
+[node name="Physical Bone spine_01_x" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1501584741 groups=["bones"]]
+transform = Transform3D(99.99782, -0.66025525, -1.1496604e-07, -0.3903367, -59.11776, -80.653206, 0.53251696, 80.65144, -59.119045, 9.529603e-08, 97.39568, 3.8101099)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.614398e-10, 3.3717328e-08, 0.11612022)
+body_offset = Transform3D(100.00002, 1.4901161e-07, -2.9802322e-08, 0, 0, -100, 0, 100.000015, 3.8146973e-06, 5.9604645e-08, 11.612022, -3.8146973e-06)
+gravity_scale = 0.326
+bone_name = "spine_01.x"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone spine_01_x" unique_id=563162199 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_84lrc")
+
+[node name="Physical Bone spine_02_x" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1027280309 groups=["bones"]]
+transform = Transform3D(100, 2.3989835e-05, -1.6862577e-07, 2.1531116e-05, -90.056564, -43.47201, -1.0580722e-05, 43.47201, -90.056564, 2.704652e-07, 111.8092, 21.132517)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.95924e-09, 1.7718703e-08, 0.1161213)
+body_offset = Transform3D(100.00001, 1.014032e-07, 1.7644197e-08, 4.0376108e-08, 0, -99.999985, -1.0913936e-11, 100.000015, -1.5258789e-05, 1.9387517e-07, 11.612129, 0)
+gravity_scale = 0.326
+bone_name = "spine_02.x"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone spine_02_x" unique_id=1092077752 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_1gkgk")
+
+[node name="Physical Bone neck_x" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=670325490 groups=["bones"]]
+transform = Transform3D(-1.3452072, 99.99096, 3.5301202e-06, -5.2593446, -0.07075195, -99.86158, -99.85255, -1.3433453, 5.2598205, 5.0100392e-05, 119.91281, 31.429052)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0931428e-08, -5.016604e-07, 0.030598143)
+body_offset = Transform3D(-1.3828278e-05, 100.00002, 5.155802e-06, 0.00013446808, 5.4612756e-06, -100, -100.000015, -1.347065e-05, -0.00010108948, 5.0008297e-05, 3.0598145, 0)
+gravity_scale = 0.326
+bone_name = "neck.x"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone neck_x" unique_id=232844014 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_n1xt3")
+
+[node name="Physical Bone shoulder_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1899204341 groups=["bones"]]
+transform = Transform3D(48.409317, -0.09321254, -87.501595, -75.70138, 50.108, -41.93435, 43.88439, 86.54005, 24.186377, 11.090193, 108.82517, 24.140097)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9606406e-05, 2.9211984e-07, 0.07605676)
+body_offset = Transform3D(99.99999, 2.2888184e-05, 5.722046e-06, 7.6293945e-06, 1.1444092e-05, -99.999985, 0, 99.999985, 1.7166138e-05, 0.002960205, 7.6056747, -3.0517578e-05)
+gravity_scale = 0.326
+bone_name = "shoulder.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone shoulder_l" unique_id=1175166648 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_frw52")
+
+[node name="Physical Bone arm_stretch_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1418604089 groups=["bones"]]
+transform = Transform3D(4.241721, 90.617714, -42.076588, -94.32965, 17.510183, 28.201258, 32.92302, 38.49448, 86.22211, 23.141052, 108.388916, 11.2232)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4715936e-07, 1.108242e-07, 0.12848905)
+body_offset = Transform3D(100.000015, 2.670288e-05, 2.670288e-05, 1.1444092e-05, 0.00023651123, -100.000015, -1.335144e-05, 100.00002, 0.00024032593, -3.8146973e-05, 12.848907, -4.196167e-05)
+gravity_scale = 0.326
+bone_name = "arm_stretch.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone arm_stretch_l" unique_id=1491318622 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_vdexl")
+
+[node name="Physical Bone forearm_stretch_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=262486033 groups=["bones"]]
+transform = Transform3D(-90.61784, -41.389515, -8.678499, -17.509874, 18.041594, 96.78794, -38.49432, 89.22674, -23.596151, 29.677687, 92.15915, 3.2181122)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.4647865e-07, -1.1780844e-07, 0.13024597)
+body_offset = Transform3D(0, 100.000015, -2.670288e-05, -1.9073486e-06, -1.335144e-05, -100.00001, -100.00002, 3.8146973e-06, -9.536743e-06, 1.5258789e-05, 13.024597, -5.340576e-05)
+gravity_scale = 0.326
+bone_name = "forearm_stretch.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone forearm_stretch_l" unique_id=1616211502 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_ylkuf")
+
+[node name="Physical Bone hand_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=484271296 groups=["bones"]]
+transform = Transform3D(97.68461, 21.352282, 1.340886, 10.534673, -53.460796, 83.850845, 18.620914, -81.76812, -54.47236, 30.971987, 74.165115, 10.325719)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.543728e-07, -1.0479707e-06, 0.0650245)
+body_offset = Transform3D(14.39245, -96.705284, -20.998749, -2.861023e-06, 21.219658, -97.7227, 98.95886, 14.064688, 3.054016, 1.3653183, 6.354393, -0.19866562)
+gravity_scale = 0.326
+bone_name = "hand.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone hand_l" unique_id=282502894 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_lhlm3")
+
+[node name="Physical Bone c_index1_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1159143676 groups=["bones"]]
+transform = Transform3D(-26.955643, 50.14189, 82.214264, 42.384796, -70.48257, 56.883537, 86.4692, 50.17967, -2.2535079, 29.477346, 67.74244, 13.907495)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3966144e-05, 1.7738219e-05, 0.017101329)
+body_offset = Transform3D(100, 0, 5.7578087e-05, 5.567074e-05, -0.00022697449, -99.999985, 2.2888184e-05, 100.00001, -0.00022232533, 0.0023956299, 1.7101326, -0.0017700195)
+gravity_scale = 0.326
+bone_name = "c_index1.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_index1_l" unique_id=790969719 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_ujtmk")
+
+[node name="Physical Bone c_index2_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1100112544 groups=["bones"]]
+transform = Transform3D(-28.35478, -22.775768, 93.15188, 41.34634, -90.54945, -9.553935, 86.52449, 35.805893, 35.09204, 26.652689, 66.92043, 13.406085)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.4196785e-08, 1.4161174e-07, 0.015345746)
+body_offset = Transform3D(100.000015, 2.0980835e-05, 5.1498413e-05, 3.0517578e-05, 7.1525574e-05, -100, -3.8146973e-06, 100.00002, 7.1525574e-05, 7.6293945e-06, 1.5345745, -1.5258789e-05)
+gravity_scale = 0.326
+bone_name = "c_index2.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_index2_l" unique_id=1986959582 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_u1dnu")
+
+[node name="Physical Bone c_middle1_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1265645506 groups=["bones"]]
+transform = Transform3D(-44.90918, -6.5502663, 89.10813, 85.174164, 26.989109, 44.910465, -26.991245, 96.06603, -6.5414534, 29.843637, 66.81416, 11.512182)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1108429e-07, 4.969601e-09, 0.018284034)
+body_offset = Transform3D(4.7683716e-05, 100.000015, -2.7179718e-05, -5.4836273e-06, -2.7179718e-05, -100, -100.00001, 6.484985e-05, 1.835823e-05, 0, 1.8284035, -1.1444092e-05)
+gravity_scale = 0.326
+bone_name = "c_middle1.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_middle1_l" unique_id=679976170 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_ntr8x")
+
+[node name="Physical Bone c_middle2_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=2011801691 groups=["bones"]]
+transform = Transform3D(-7.2915163, -70.42826, 70.61654, 26.607101, -69.61249, -66.679565, 96.11918, 13.927062, 23.814722, 27.11192, 67.03392, 11.259924)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.2121815e-07, -3.724238e-07, 0.015611437)
+body_offset = Transform3D(100.000046, 0.00014209747, 0.000207901, 0.00018501282, -4.839897e-05, -100.00001, -0.0001373291, 100.00001, -5.7935715e-05, -9.536743e-05, 1.5611439, 3.8146973e-05)
+gravity_scale = 0.326
+bone_name = "c_middle2.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_middle2_l" unique_id=861138294 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_g0b72")
+
+[node name="Physical Bone c_pinky1_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=771983166 groups=["bones"]]
+transform = Transform3D(5.452662, -4.377424, 99.75523, 98.64842, -15.223789, -6.060208, 15.451807, 98.737404, 3.488158, 29.964138, 67.17795, 6.1060257)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1443508e-06, 3.0222728e-07, 0.012256715)
+body_offset = Transform3D(1.4305115e-05, 100.00003, 0.00049090385, -8.34465e-07, 0.00048041344, -100.00002, -100, 1.9073486e-05, -4.7683716e-07, -3.6239624e-05, 1.2256718, 0.00011444092)
+gravity_scale = 0.326
+bone_name = "c_pinky1.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_pinky1_l" unique_id=1036374249 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_lih7m")
+
+[node name="Physical Bone c_pinky2_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1288376598 groups=["bones"]]
+transform = Transform3D(65.91289, -2.3298244, 75.1669, 74.079445, -15.201569, -65.43049, 12.950962, 98.81035, -8.293872, 27.932787, 67.95623, 6.1525564)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5257507e-07, 9.411846e-09, 0.010757712)
+body_offset = Transform3D(2.3841858e-05, 100.00002, -0.0005750656, -2.3961067e-05, -0.00058555603, -100.000015, -99.99999, 2.193451e-05, 1.1920929e-07, 5.2452087e-06, 1.0757713, -1.5258789e-05)
+gravity_scale = 0.326
+bone_name = "c_pinky2.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_pinky2_l" unique_id=714497750 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_ipjap")
+
+[node name="Physical Bone c_ring1_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1772427837 groups=["bones"]]
+transform = Transform3D(-21.05885, -5.6581497, 97.5936, 97.39765, 7.343393, 21.44231, -8.379919, 99.569374, 3.964471, 29.54064, 66.71234, 8.653717)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5890816e-06, -1.961973e-06, 0.017431447)
+body_offset = Transform3D(-2.861023e-06, 100.00001, 3.9815903e-05, -7.987022e-06, 3.33786e-05, -100.000015, -100, 1.1444092e-05, 1.2427568e-05, 0.00019550323, 1.743145, -0.00075912476)
+gravity_scale = 0.326
+bone_name = "c_ring1.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_ring1_l" unique_id=1879293496 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_mabw3")
+
+[node name="Physical Bone c_ring2_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1944299008 groups=["bones"]]
+transform = Transform3D(-1.0643944, -79.13825, 61.122864, 8.437896, -60.979397, -78.80556, 99.637695, 4.3186817, 7.326664, 26.96031, 67.48114, 8.478574)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.308098e-08, -2.005275e-08, 0.014490243)
+body_offset = Transform3D(100.00003, 1.4305115e-06, -2.7656555e-05, -4.4822693e-05, -0.000106841326, -100, -4.7683716e-07, 100.000015, -0.00012487173, -1.9073486e-06, 1.4490242, 3.8146973e-06)
+gravity_scale = 0.326
+bone_name = "c_ring2.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_ring2_l" unique_id=1683065562 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_pgviq")
+
+[node name="Physical Bone c_thumb1_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=492012890 groups=["bones"]]
+transform = Transform3D(-76.08391, -19.20924, 61.985844, 43.97589, 54.98038, 71.01605, -47.7217, 81.29061, -33.383793, 27.761707, 75.13711, 13.297361)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3384611e-06, -6.414659e-08, 0.028397901)
+body_offset = Transform3D(100.00001, 2.670288e-05, -0.00010585785, -9.8228455e-05, 9.727478e-05, -100.00001, -4.196167e-05, 100, 9.1552734e-05, 0.00013685226, 2.8397903, 3.8146973e-06)
+gravity_scale = 0.326
+bone_name = "c_thumb1.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_thumb1_l" unique_id=1056948103 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_kc0h1")
+
+[node name="Physical Bone c_thumb2_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=2022632219 groups=["bones"]]
+transform = Transform3D(-65.85728, -21.753452, 72.03893, 66.567055, 27.804861, 69.25112, -35.094833, 93.5611, -3.8308911, 24.950575, 72.11008, 14.301211)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4994681e-08, 1.5324062e-07, 0.014592209)
+body_offset = Transform3D(99.99999, -2.670288e-05, 0.00010275841, 0.00011229515, -0.0001347065, -100.00001, -3.8146973e-06, 100.000015, -0.00013518333, 0, 1.4592209, -1.335144e-05)
+gravity_scale = 0.326
+bone_name = "c_thumb2.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_thumb2_l" unique_id=1480951753 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_3j4ko")
+
+[node name="Physical Bone shoulder_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1311359764 groups=["bones"]]
+transform = Transform3D(48.409298, 0.09317715, 87.50161, 75.7014, 50.107986, -41.934326, -43.88436, 86.54006, 24.186388, -11.084179, 108.82523, 24.14009)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.151553e-08, -1.0093832e-07, 0.07600446)
+body_offset = Transform3D(100, -4.5776367e-05, 2.002716e-05, 1.1444092e-05, 3.0517578e-05, -99.99999, 3.0517578e-05, 99.99999, 3.2424927e-05, 7.6293945e-06, 7.600445, 7.6293945e-06)
+gravity_scale = 0.326
+bone_name = "shoulder.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone shoulder_r" unique_id=1231012621 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_yokst")
+
+[node name="Physical Bone arm_stretch_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=444970457 groups=["bones"]]
+transform = Transform3D(88.03212, -2.078648, 47.392254, -12.4883, 95.36445, 27.380016, -45.764496, -30.021694, 83.69176, -23.824017, 108.4944, 11.548411)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.386846e-07, 1.4523594e-07, 0.1284881)
+body_offset = Transform3D(9.250641e-05, 100.000015, 5.722046e-06, 3.8146973e-06, 1.9073486e-05, -99.999985, -100, 6.580353e-05, -7.6293945e-06, -1.5258789e-05, 12.848804, -2.2888184e-05)
+gravity_scale = 0.326
+bone_name = "arm_stretch.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone arm_stretch_r" unique_id=1244548009 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_u2wqx")
+
+[node name="Physical Bone forearm_stretch_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=132117880 groups=["bones"]]
+transform = Transform3D(88.03244, -47.319057, 3.3464315, -12.48789, -16.31126, 97.86724, -45.764008, -86.57281, -20.268349, -30.349224, 92.22975, 3.4348516)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5595586e-07, -3.9846846e-09, 0.13024454)
+body_offset = Transform3D(0, 99.99999, 3.0517578e-05, 0, 1.7166138e-05, -100.00001, -99.999985, 3.8146973e-06, -2.670288e-05, -3.5762787e-06, 13.024452, 1.9073486e-05)
+gravity_scale = 0.326
+bone_name = "forearm_stretch.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone forearm_stretch_r" unique_id=1877893003 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_eq6du")
+
+[node name="Physical Bone hand_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1963302242 groups=["bones"]]
+transform = Transform3D(97.62789, -21.639729, -0.71941566, -11.918325, -56.484283, 81.65464, -18.076199, -79.63196, -57.72351, -30.767845, 74.61145, 10.265623)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1187589e-08, 2.172601e-07, 0.065023765)
+body_offset = Transform3D(14.39222, 96.70529, 20.99877, -2.3841858e-06, 21.219671, -97.7227, -98.95888, 14.064475, 3.0539718, -1.3654404, 6.354294, -0.1985817)
+gravity_scale = 0.326
+bone_name = "hand.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone hand_r" unique_id=1497569048 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_cjdrv")
+
+[node name="Physical Bone c_index1_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=347892744 groups=["bones"]]
+transform = Transform3D(-27.163286, -50.667076, -81.823006, -45.563805, -68.117165, 57.30613, -84.77084, 52.8479, -4.5829854, -29.326393, 68.32521, 14.09738)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.318594e-06, -1.5486781e-06, 0.017045023)
+body_offset = Transform3D(99.99998, -7.6293945e-06, 4.9114227e-05, 3.695488e-05, -0.0001809597, -99.999985, 3.8146973e-06, 100.00002, -0.00020194054, -0.00023269653, 1.7045021, 0.00015830994)
+gravity_scale = 0.326
+bone_name = "c_index1.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_index1_r" unique_id=452290476 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_264eg")
+
+[node name="Physical Bone c_index2_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=80204443 groups=["bones"]]
+transform = Transform3D(-28.555056, 22.125662, -93.24733, -44.51856, -89.22594, -7.5385885, -84.86877, 39.359715, 35.328545, -26.500805, 67.46409, 13.633122)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5405134e-07, -3.4229834e-07, 0.015345138)
+body_offset = Transform3D(99.999985, -3.8146973e-06, -9.536743e-06, -9.536743e-06, -3.2424927e-05, -99.99998, -1.1444092e-05, 100, -6.67572e-06, -1.5258789e-05, 1.5345135, 3.4332275e-05)
+gravity_scale = 0.326
+bone_name = "c_index2.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_index2_r" unique_id=666559348 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_3xe2y")
+
+[node name="Physical Bone c_middle1_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1647544951 groups=["bones"]]
+transform = Transform3D(-6.6448116, -45.51296, -88.79424, -30.695175, -83.74294, 45.220863, -94.940254, 30.26039, -8.405722, -29.690596, 67.30515, 11.740965)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8758447e-07, 6.3216234e-08, 0.018284075)
+body_offset = Transform3D(99.99999, -3.8146973e-05, 8.106232e-06, -5.722046e-06, 8.058548e-05, -99.99999, 2.670288e-05, 100, 7.1525574e-05, 2.861023e-05, 1.8284073, -7.6293945e-06)
+gravity_scale = 0.326
+bone_name = "c_middle1.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_middle1_r" unique_id=539923176 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_4fjic")
+
+[node name="Physical Bone c_middle2_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=660173626 groups=["bones"]]
+transform = Transform3D(-7.383284, 69.93905, -71.091606, -30.3103, -69.48762, -65.213165, -95.00933, 16.733206, 26.329203, -26.9625, 67.496475, 11.480498)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3604803e-05, 4.2577194e-05, 0.015582717)
+body_offset = Transform3D(99.99998, -3.2424927e-05, -1.7166138e-05, -1.5258789e-05, -0.0010409355, -99.99999, 1.4305115e-05, 99.99999, -0.0010123253, 0.0033607483, 1.5582714, -0.0042419434)
+gravity_scale = 0.326
+bone_name = "c_middle2.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_middle2_r" unique_id=412564372 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_flu7t")
+
+[node name="Physical Bone c_pinky1_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=619854310 groups=["bones"]]
+transform = Transform3D(-4.1816206, 4.794903, -99.79741, 11.36472, -99.21368, -5.2430506, -99.26408, -11.560943, 3.6038117, -29.803585, 67.45736, 6.3246183)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0238092e-08, 4.0506396e-08, 0.012256912)
+body_offset = Transform3D(100.000015, 9.536743e-06, 5.722046e-06, 9.536743e-07, -0.00033956766, -99.99998, -2.2888184e-05, 99.99998, -0.00033047795, 9.536743e-07, 1.2256908, 0)
+gravity_scale = 0.326
+bone_name = "c_pinky1.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_pinky1_r" unique_id=698606669 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_o43hn")
+
+[node name="Physical Bone c_pinky2_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=126957396 groups=["bones"]]
+transform = Transform3D(-2.1349773, 65.41956, -75.60241, 11.325756, -74.974594, -65.19615, -99.333626, -9.954466, -5.8085694, -27.767069, 68.222984, 6.3429346)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8861655e-08, 4.942732e-08, 0.010757697)
+body_offset = Transform3D(100.00003, -5.1498413e-05, 0.00013494492, 0.0001411438, 0.0002425909, -99.999985, 3.6239624e-05, 99.99997, 0.00024974346, -3.33786e-06, 1.0757694, -7.6293945e-06)
+gravity_scale = 0.326
+bone_name = "c_pinky2.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_pinky2_r" unique_id=1916168293 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_k5uj1")
+
+[node name="Physical Bone c_ring1_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1698251924 groups=["bones"]]
+transform = Transform3D(-5.6156063, -21.72895, -97.44905, -11.2085905, -96.84888, 22.241032, -99.21105, 12.171633, 3.003142, -29.388985, 67.08915, 8.889072)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8188457e-08, 6.97389e-08, 0.017398799)
+body_offset = Transform3D(99.99999, -3.8146973e-06, 2.3841858e-07, -1.04904175e-05, 0.00025436282, -99.99998, -1.7166138e-05, 100, 0.00025692582, 3.8146973e-06, 1.7398796, -1.1444092e-05)
+gravity_scale = 0.326
+bone_name = "c_ring1.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_ring1_r" unique_id=1695574752 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_5646l")
+
+[node name="Physical Bone c_ring2_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=495033760 groups=["bones"]]
+transform = Transform3D(-1.0293888, 78.71745, -61.664444, -12.335612, -61.29663, -78.042015, -99.23091, 6.8033295, 10.341261, -26.79996, 67.833015, 8.686978)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.630971e-08, -4.6876877e-08, 0.014490199)
+body_offset = Transform3D(100, -1.859665e-05, -1.9073486e-05, -7.6293945e-06, -0.00022697449, -100.00002, 0, 100.00002, -0.00020301342, 1.9073486e-06, 1.4490204, 7.6293945e-06)
+gravity_scale = 0.326
+bone_name = "c_ring2.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_ring2_r" unique_id=335693072 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_uvbde")
+
+[node name="Physical Bone c_thumb1_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=2079660862 groups=["bones"]]
+transform = Transform3D(-19.507532, -76.42586, -61.46988, -57.99846, -41.552486, 70.06832, -79.09257, 49.32018, -36.219948, -27.553932, 75.67758, 13.200558)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.66577e-09, 1.0385747e-08, 0.028396001)
+body_offset = Transform3D(1.9073486e-05, 99.999985, -0.0001373291, 2.4795532e-05, -0.00011634827, -99.99998, -100, 1.5258789e-05, -3.0517578e-05, 2.861023e-06, 2.8395996, 0)
+gravity_scale = 0.326
+bone_name = "c_thumb1.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_thumb1_r" unique_id=1371710023 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_j48r5")
+
+[node name="Physical Bone c_thumb2_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1349145120 groups=["bones"]]
+transform = Transform3D(-66.341255, 21.85559, -71.562355, -64.69075, 31.309187, 69.53303, 37.60244, 92.42331, -6.6323647, -24.763735, 72.672806, 14.325796)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4979678e-08, 9.992002e-07, 0.0145985475)
+body_offset = Transform3D(99.99998, 0, 0.00010895729, 0.000118494034, -0.00017166138, -99.99996, 0, 100, -0.00018119812, 1.9073486e-06, 1.4598541, -9.727478e-05)
+gravity_scale = 0.326
+bone_name = "c_thumb2.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone c_thumb2_r" unique_id=2142389152 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_retvj")
+
+[node name="Physical Bone thigh_stretch_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=936521044 groups=["bones"]]
+transform = Transform3D(16.474415, 86.50311, -47.389927, 62.776196, 27.862999, 72.6829, 76.077225, -41.72367, -49.713093, 19.168251, 50.022114, 9.60272)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.3273186e-08, 2.069978e-08, 0.20426321)
+body_offset = Transform3D(99.99956, 7.6293945e-06, -1.5258789e-05, 0, -4.386902e-05, -100.00005, -1.9073486e-06, 99.99997, -3.8146973e-05, 1.1444092e-05, 20.42633, 5.722046e-06)
+gravity_scale = 0.326
+bone_name = "thigh_stretch.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone thigh_stretch_l" unique_id=1123356813 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_41fi7")
+
+[node name="Physical Bone leg_stretch_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1209339544 groups=["bones"]]
+transform = Transform3D(47.321346, 86.50315, 16.670172, -72.941765, 27.862913, 62.47525, 49.398266, -41.723644, 76.282036, 25.439919, 22.40199, 4.1607256)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7315875e-07, -1.2486444e-07, 0.20445922)
+body_offset = Transform3D(100.000046, 1.1444092e-05, 2.2888184e-05, 7.6293945e-06, -2.861023e-05, -99.99955, -1.7166138e-05, 99.999985, -2.2888184e-05, 1.2636185e-05, 20.44583, 1.7166138e-05)
+gravity_scale = 0.326
+bone_name = "leg_stretch.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone leg_stretch_l" unique_id=1865120693 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_coes1")
+
+[node name="Physical Bone foot_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=935543430 groups=["bones"]]
+transform = Transform3D(-94.50096, 5.112587, -32.30216, -11.205159, 87.73073, 46.666527, 30.724783, 47.719826, -82.333496, 25.37311, 4.972999, -4.129727)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.729465e-09, -4.705106e-07, 0.08820503)
+body_offset = Transform3D(100.00006, -8.583069e-06, -7.6293945e-06, -4.386902e-05, 0.00017166138, -100.000725, 6.67572e-06, 99.99948, 0.0005226135, 0, 8.820567, 9.536743e-07)
+gravity_scale = 0.326
+bone_name = "foot.l"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone foot_l" unique_id=1587753018 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_p8xoi")
+
+[node name="Physical Bone thigh_stretch_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=772068855 groups=["bones"]]
+transform = Transform3D(7.94186, -87.36805, 47.997417, -59.414257, 34.513687, 72.65502, -80.042946, -34.287468, -49.168045, -19.292358, 50.027786, 9.4913845)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5002588e-08, -6.4369246e-08, 0.20426345)
+body_offset = Transform3D(99.99954, 1.1444092e-05, 4.9591064e-05, 5.340576e-05, 7.6293945e-05, -100, -1.9073486e-06, 99.99999, 7.8201294e-05, -7.6293945e-06, 20.426346, -9.536743e-06)
+gravity_scale = 0.326
+bone_name = "thigh_stretch.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone thigh_stretch_r" unique_id=1708055960 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_niqah")
+
+[node name="Physical Bone leg_stretch_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1945402352 groups=["bones"]]
+transform = Transform3D(48.444214, -87.368, -4.4711394, 68.19631, 34.513824, 64.48302, -54.79436, -34.28744, 76.3017, -28.182337, 22.002909, 3.9340398)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.078603e-08, -1.4748467e-08, 0.20445868)
+body_offset = Transform3D(99.999985, -7.8201294e-05, 6.866455e-05, 3.8146973e-06, -1.335144e-05, -99.99953, 7.43866e-05, 100, -1.1444092e-05, -5.9604645e-06, 20.445776, 3.8146973e-06)
+gravity_scale = 0.326
+bone_name = "leg_stretch.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone leg_stretch_r" unique_id=293390621 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_pqvsn")
+
+[node name="Physical Bone foot_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=2112193001 groups=["bones"]]
+transform = Transform3D(-93.24426, -12.879441, 33.758396, 4.576626, 88.46862, 46.39351, -35.840813, 44.80428, -81.902466, -30.824465, 4.781134, -4.423727)
+collision_layer = 4
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5896882e-08, -2.7617932e-07, 0.08820493)
+body_offset = Transform3D(100.00001, 0.0001296997, 1.9073486e-05, 8.773804e-05, 3.0517578e-05, -100.000824, 2.4795532e-05, 99.9997, 0.00035095215, 1.9073486e-06, 8.820566, -3.33786e-06)
+gravity_scale = 0.326
+bone_name = "foot.r"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone foot_r" unique_id=79585054 groups=["bone-collider"]]
+transform = Transform3D(0.01, 0, 0, 0, -4.3711387e-10, 0.01, 0, -0.01, -4.3711387e-10, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_xaf88")
+
 [node name="WheelbarrowWheel" parent="pivot/models/ManCharacterAnimations5" index="4" unique_id=538355572]
 visible = false
 
@@ -168,6 +1046,11 @@ gizmo_extents = 0.3
 [node name="handle_marker_r" type="Marker3D" parent="pivot/models/ManCharacterAnimations5/Wheelbarrow" index="2" unique_id=1771841239]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.285, 0.698, 0.103)
 gizmo_extents = 0.3
+
+[node name="wheelbarrow_target" type="Marker3D" parent="pivot" unique_id=1578148856]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68110275, -0.47550875)
+
+[node name="static" type="StaticBody3D" parent="pivot/wheelbarrow_target" unique_id=696739852]
 
 [node name="character_capsule" type="CollisionShape3D" parent="." unique_id=1715605026]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.889, 0)

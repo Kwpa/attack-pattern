@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bfiscgliiso23"]
 
 [ext_resource type="Script" uid="uid://dncy72he358ea" path="res://Scripts/speed_ramp.gd" id="1_8gbba"]
-[ext_resource type="PackedScene" uid="uid://c3vppcdu10xyu" path="res://Scenes/player_rotate.tscn" id="2_8gbba"]
 [ext_resource type="Script" uid="uid://ce0nnq2bgc5wl" path="res://Scripts/free_look_camera.gd" id="2_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://ljrbamelikn2" path="res://Scenes/player_coupling.tscn" id="2_kry3j"]
 [ext_resource type="PackedScene" uid="uid://bh2nlyfxrv1ke" path="res://Scenes/ball.tscn" id="4_jjvhh"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kyeng"]
@@ -29,6 +29,7 @@ size = Vector3(5.0927734, 4.2407227, 24.30957)
 
 [node name="ground" type="StaticBody3D" parent="env" unique_id=1365175889]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+collision_mask = 7
 
 [node name="col" type="CollisionShape3D" parent="env/ground" unique_id=1794896162]
 shape = SubResource("BoxShape3D_kyeng")
@@ -39,6 +40,7 @@ mesh = SubResource("BoxMesh_ugcao")
 
 [node name="ramp" type="RigidBody3D" parent="env" unique_id=77961823]
 transform = Transform3D(1, 0, 0, 0, 0.86602527, -0.49999994, 0, 0.49999994, 0.86602527, 0, -1, -6.490711)
+collision_mask = 7
 physics_material_override = SubResource("PhysicsMaterial_kyeng")
 freeze = true
 
@@ -63,6 +65,7 @@ shape = SubResource("BoxShape3D_ugcao")
 
 [node name="ramp2" type="RigidBody3D" parent="env" unique_id=163804829]
 transform = Transform3D(1, 0, 0, 0, 0.86602527, -0.49999994, 0, 0.49999994, 0.86602527, 0, 3.8651896, -19.239096)
+collision_mask = 7
 physics_material_override = SubResource("PhysicsMaterial_kyeng")
 freeze = true
 
@@ -103,8 +106,8 @@ transform = Transform3D(68.72952, 0, 0, 0, 17.770538, 0, 0, 0, 67.01308, -155.16
 
 [node name="playable_characters" type="Node" parent="." unique_id=275531727]
 
-[node name="player_wheelbarrow_jointed" parent="playable_characters" unique_id=2118199326 instance=ExtResource("2_8gbba")]
-push_force = 10.0
+[node name="player_coupling" parent="playable_characters" unique_id=1967834574 instance=ExtResource("2_kry3j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.81284916, 0)
 
 [node name="enemies" type="Node" parent="." unique_id=29728881]
 

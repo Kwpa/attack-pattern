@@ -19,6 +19,9 @@ var apply_extra_force := false
 
 @export var debug := false
 
+@export var start_ragdoll := false
+var ragdoll := false
+
 @export_group("Foot IK")
 @export var visual_for_IK: Node3D
 @export var ik_leg_left: TwoBoneIK3D
@@ -58,7 +61,26 @@ var last_offset_r: float = 0.0
 @export var left_foot_rotate_offset: Vector3 = Vector3(1, 0, 0)
 @export var right_foot_rotate_offset: Vector3 = Vector3(-5, 5, 0)
 
+
 var cam_starting_rotation : Vector2 = Vector2(0.0,0.0)
+
+
+func ragdoll_check():
+	if start_ragdoll:
+		$character_capsule.disabled = true
+		axis_lock_linear_x = true
+		axis_lock_linear_y = true
+		axis_lock_linear_z = true
+	else:
+		$character_capsule.disabled = false
+		axis_lock_linear_x = false
+		axis_lock_linear_y = false
+		axis_lock_linear_z = false
+
+func _ready():	
+	ragdoll_check()
+	$pivot/models/ManCharacterAnimations5.custom_init(start_ragdoll)
+
 
 func add_camera_rotation(cam_rotation : Vector2, delta):
 	$outer_gimbal.rotate_object_local(Vector3.UP, cam_rotation.x * 1 * delta)
@@ -77,7 +99,14 @@ func set_camera_rotation():
 	await tween.finished
 	set_last_dir = false
 
+
 func _physics_process(delta):
+	ragdoll_check()
+	if start_ragdoll && ragdoll == false:
+		$pivot/models/ManCharacterAnimations5.check_for_ragdoll()
+		ragdoll = true
+	
+	
 	var direction = Vector3.ZERO
 
 	if set_last_dir == false:
@@ -143,7 +172,7 @@ func _physics_process(delta):
 	for i in get_slide_collision_count():
 		var collision = get_slide_collision(i)
 		var collider = collision.get_collider()
-		print(collider.name)
+		# print(collider.name)
 		if collider is RigidBody3D:
 			collider.apply_central_impulse(-collision.get_normal() * push_force)
 		if collider.name == "ramp":

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://ceboa7ft3g2y0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ugcao"]
+size = Vector3(1, 0.37109375, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ugcao"]
+size = Vector3(1, 0.4025879, 1)
+
+[node name="barrow_phys" type="Node3D" unique_id=1305062881]
+
+[node name="body" type="RigidBody3D" parent="." unique_id=882940101]
+collision_layer = 2
+axis_lock_angular_x = true
+axis_lock_angular_z = true
+can_sleep = false
+freeze_mode = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="body" unique_id=1102210936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.003957957, 0)
+shape = SubResource("BoxShape3D_ugcao")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="body/CollisionShape3D" unique_id=1156374235]
+mesh = SubResource("BoxMesh_ugcao")
