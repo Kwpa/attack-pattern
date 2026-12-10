@@ -145,7 +145,8 @@ func _physics_process(delta):
 	##else:
 		#$anim_player.speed_scale = 1
 	
-	$pivot.rotation_degrees.x = slope_modify
+	## SLOPE MODIFY
+	#$pivot.rotation_degrees.x = slope_modify
 		
 	# Ground Velocity 
 	if is_on_floor():

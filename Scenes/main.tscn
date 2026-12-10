@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://dncy72he358ea" path="res://Scripts/speed_ramp.gd" id="1_8gbba"]
 [ext_resource type="Script" uid="uid://ce0nnq2bgc5wl" path="res://Scripts/free_look_camera.gd" id="2_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://ljrbamelikn2" path="res://Scenes/player_coupling.tscn" id="2_kry3j"]
-[ext_resource type="PackedScene" uid="uid://bh2nlyfxrv1ke" path="res://Scenes/ball.tscn" id="4_jjvhh"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kyeng"]
 size = Vector3(1000, 2, 1000)
@@ -22,6 +21,10 @@ size = Vector3(5, 1, 50)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ugcao"]
 size = Vector3(5.0927734, 4.2407227, 24.30957)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8gbba"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_jjvhh"]
 
 [node name="main" type="Node3D" unique_id=758352277]
 
@@ -62,6 +65,21 @@ disabled = true
 [node name="area_force_col" type="CollisionShape3D" parent="env/ramp/area" unique_id=1844849371]
 transform = Transform3D(1, 0, 0, 0, 1.0000012, 2.9802322e-08, 0, -2.9802322e-08, 1.0000012, 0, 1.6203647, -1.9073486e-06)
 shape = SubResource("BoxShape3D_ugcao")
+
+[node name="ramp3" type="RigidBody3D" parent="env" unique_id=1839086339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.016314, 0, -4.123537)
+collision_mask = 7
+physics_material_override = SubResource("PhysicsMaterial_kyeng")
+freeze = true
+
+[node name="col" type="CollisionShape3D" parent="env/ramp3" unique_id=434353370]
+transform = Transform3D(5.3449464, 0, 0, 0, 0.99999994, 0, 0, 0, 0.15061162, 0, 0, 0)
+shape = SubResource("BoxShape3D_8gbba")
+
+[node name="mesh" type="MeshInstance3D" parent="env/ramp3" unique_id=1442368657]
+transform = Transform3D(5.3449464, 0, 0, 0, 0.9999999, 0, 0, 0, 0.15061162, 0, 0, 0)
+layers = 3
+mesh = SubResource("BoxMesh_jjvhh")
 
 [node name="ramp2" type="RigidBody3D" parent="env" unique_id=163804829]
 transform = Transform3D(1, 0, 0, 0, 0.86602527, -0.49999994, 0, 0.49999994, 0.86602527, 0, 3.8651896, -19.239096)
@@ -118,9 +136,6 @@ transform = Transform3D(-0.021934224, 0.30455008, -0.95224375, 0, 0.95247287, 0.
 script = ExtResource("2_bo1nx")
 
 [node name="items" type="Node" parent="." unique_id=1841722751]
-
-[node name="ball" parent="items" unique_id=640176452 instance=ExtResource("4_jjvhh")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9981453, -9.317583)
 
 [connection signal="body_entered" from="env/ramp/area" to="env/ramp/area" method="_on_body_entered"]
 [connection signal="body_exited" from="env/ramp/area" to="env/ramp/area" method="_on_body_exited"]

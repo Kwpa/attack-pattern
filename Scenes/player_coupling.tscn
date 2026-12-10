@@ -14,44 +14,59 @@ transform = Transform3D(-100, 0, 8.742277e-06, 0, 100, 0, -8.742277e-06, 0, -100
 [node name="barrow_rb" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/barrow_code" index="0" unique_id=948314421]
 freeze_mode = 1
 
+[node name="col1_remote" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/barrow_code/barrow_rb/col" parent_id_path=PackedInt32Array(36991765, 94999442) index="1" unique_id=954268412]
+remote_path = NodePath("../../../../../../../../col")
+
+[node name="col2_remote" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/barrow_code/barrow_rb/col2" parent_id_path=PackedInt32Array(36991765, 705380826) index="1" unique_id=265342671]
+remote_path = NodePath("../../../../../../../../col2")
+
+[node name="col3_remote" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/barrow_code/barrow_rb/col3" parent_id_path=PackedInt32Array(36991765, 869680706) index="1" unique_id=87414906]
+remote_path = NodePath("../../../../../../../../col3")
+
 [node name="hinge" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/barrow_code" index="1" unique_id=2134440729]
 transform = Transform3D(2.9802322e-08, 0, -1, 0, 1, 0, 1, 0, 2.9802322e-08, 0, 0, 0)
 node_a = NodePath("../../../../../wheelbarrow_target/static")
 node_b = NodePath("../barrow_rb")
 
 [node name="Physical Bone root_x" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(2118199326, 383469249) index="0" unique_id=2122191143]
-transform = Transform3D(100, -0.000411471, -4.4465425e-05, 4.1073e-11, 10.743913, -99.421165, 0.0004138666, 99.421165, 10.743913, 5.1353454e-06, 76.44937, -1.803324)
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4102677e-10, 9.313226e-10, 0.116482645)
-body_offset = Transform3D(100, 0.00029095286, 3.1441712e-05, -7.806256e-18, 10.743911, -99.421165, -0.0002926469, 99.421165, 10.743911, -3.7065174e-06, 11.580841, -1.2514794)
+transform = Transform3D(100, -0.000411471, -4.4465425e-05, 4.1073e-11, 10.743913, -99.421165, 0.0004138666, 99.421165, 10.743913, 5.1353168e-06, 76.44937, -1.803324)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.41311e-10, 9.313226e-10, 0.116482645)
+body_offset = Transform3D(100, 0.00029095286, 3.1441712e-05, -7.806256e-18, 10.743911, -99.421165, -0.0002926469, 99.421165, 10.743911, -3.706546e-06, 11.580841, -1.2514794)
 
 [node name="Physical Bone spine_02_x" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(2118199326, 383469249) index="2" unique_id=1027280309]
-transform = Transform3D(100, 2.3989835e-05, -1.6862487e-07, 2.1531116e-05, -90.056564, -43.47201, -1.0580722e-05, 43.47201, -90.056564, 1.8804656e-07, 111.8092, 21.132517)
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.135054e-09, 1.7718703e-08, 0.1161213)
-body_offset = Transform3D(100.00001, 1.014032e-07, 1.7642378e-08, 4.0376108e-08, 0, -99.999985, -1.0913936e-11, 100.000015, -1.5258789e-05, 1.1145676e-07, 11.612129, 0)
-
-[node name="Physical Bone thigh_stretch_l" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(2118199326, 383469249) index="32" unique_id=936521044]
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.3273186e-08, 2.069978e-08, 0.20426321)
-body_offset = Transform3D(99.99956, 7.6293945e-06, -1.5258789e-05, 0, -4.386902e-05, -100.00005, -1.9073486e-06, 99.99997, -3.8146973e-05, 1.1444092e-05, 20.42633, 5.722046e-06)
+transform = Transform3D(100, 2.3989835e-05, -1.6862577e-07, 2.1531116e-05, -90.056564, -43.47201, -1.0580722e-05, 43.47201, -90.056564, 1.8812318e-07, 111.8092, 21.132517)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1358201e-09, 1.7718703e-08, 0.1161213)
+body_offset = Transform3D(100.00001, 1.014032e-07, 1.7644197e-08, 4.0376108e-08, 0, -99.999985, -1.0913936e-11, 100.000015, -1.5258789e-05, 1.11533154e-07, 11.612129, 0)
 
 [node name="Physical Bone leg_stretch_l" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(2118199326, 383469249) index="33" unique_id=1209339544]
-transform = Transform3D(47.321346, 86.50315, 16.670172, -72.941765, 27.862913, 62.47525, 49.398266, -41.723644, 76.282036, 25.439919, 22.401928, 4.1606793)
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.972723e-07, -1.4393778e-07, 0.20445998)
-body_offset = Transform3D(100.000046, 1.1444092e-05, 2.2888184e-05, 7.6293945e-06, -2.861023e-05, -99.99955, -1.7166138e-05, 99.999985, -2.2888184e-05, 3.504753e-05, 20.445906, 1.9073486e-05)
+transform = Transform3D(47.321346, 86.50315, 16.67017, -72.941765, 27.862913, 62.475246, 49.398266, -41.723644, 76.28203, 25.43992, 22.40188, 4.160633)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.470328e-07, -2.1633183e-07, 0.20446059)
+body_offset = Transform3D(100.000046, 1.1444092e-05, 3.4332275e-05, 7.6293945e-06, -2.861023e-05, -99.99956, -1.7166138e-05, 99.999985, -2.4795532e-05, 4.7683716e-05, 20.44597, 2.670288e-05)
 
 [node name="Physical Bone foot_l" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(2118199326, 383469249) index="34" unique_id=935543430]
-transform = Transform3D(-94.50096, 5.1125903, -32.302162, -11.205155, 87.73073, 46.666523, 30.724787, 47.719822, -82.3335, 25.37311, 4.972999, -4.129727)
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.411824e-09, -4.6378102e-07, 0.08820503)
-body_offset = Transform3D(100.00006, -1.2397766e-05, -9.536743e-06, -4.386902e-05, 0.00017166138, -100.000725, 1.1444092e-05, 99.99948, 0.00051498413, 0, 8.820567, 9.536743e-07)
-
-[node name="Physical Bone thigh_stretch_r" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(2118199326, 383469249) index="35" unique_id=772068855]
-transform = Transform3D(7.94186, -87.36805, 47.997406, -59.414257, 34.513683, 72.65502, -80.042946, -34.287464, -49.168045, -19.292358, 50.027786, 9.4913845)
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5002599e-08, -8.774535e-08, 0.20426348)
-body_offset = Transform3D(99.99954, 7.6293945e-06, 4.9591064e-05, 5.340576e-05, 8.392334e-05, -99.99999, -1.9073486e-06, 100, 8.9645386e-05, -7.6293945e-06, 20.426346, -9.536743e-06)
+transform = Transform3D(-94.50096, 5.1125913, -32.302162, -11.205155, 87.73073, 46.666527, 30.724787, 47.719822, -82.3335, 25.37311, 4.972999, -4.129727)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.0470756e-09, -4.6714578e-07, 0.08820503)
+body_offset = Transform3D(100.00006, -1.1444092e-05, -5.722046e-06, -4.386902e-05, 0.00017166138, -100.00073, 1.1444092e-05, 99.99948, 0.0005187988, 0, 8.820567, 9.536743e-07)
 
 [node name="Physical Bone foot_r" parent="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(2118199326, 383469249) index="37" unique_id=2112193001]
-transform = Transform3D(-93.244286, -12.879423, 33.758327, 4.5766125, 88.46862, 46.39352, -35.84074, 44.804295, -81.90249, -30.824465, 4.781134, -4.423727)
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0487435e-07, -2.8290887e-07, 0.08820494)
-body_offset = Transform3D(100.00001, 0.000102996826, 9.727478e-05, 0.00016403198, 3.4332275e-05, -100.000824, 4.9591064e-05, 99.99969, 0.00035858154, 1.9073486e-06, 8.820566, -3.33786e-06)
+transform = Transform3D(-93.244286, -12.87942, 33.758327, 4.5766125, 88.46861, 46.393517, -35.84074, 44.804287, -81.90249, -30.824465, 4.781134, -4.423727)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0487433e-07, -2.829088e-07, 0.08820493)
+body_offset = Transform3D(100.00001, 0.000102996826, 9.727478e-05, 0.00016403198, 3.4332275e-05, -100.000824, 4.9591064e-05, 99.99971, 0.00035858154, 1.9073486e-06, 8.820566, -3.33786e-06)
+
+[node name="RemoteTransform3D" parent="player_wheelbarrow_jointed/pivot/wheelbarrow_target" parent_id_path=PackedInt32Array(2118199326, 1578148856) index="1" unique_id=1494551605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.7336476)
+
+[node name="wheelbarrow_collider" parent="player_wheelbarrow_jointed" index="3" unique_id=882445270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68110275, -1.2091563)
+
+[node name="col" parent="player_wheelbarrow_jointed" index="4" unique_id=925948933]
+transform = Transform3D(1, 0, 7.1054274e-15, 0, 1, 0, -7.1054274e-15, 0, 1, -7.1054274e-15, 0.74862236, -1.2057595)
+
+[node name="col2" parent="player_wheelbarrow_jointed" index="5" unique_id=365021817]
+transform = Transform3D(-4.3711395e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711395e-08, 7.790024e-06, 0.24862236, -1.6217673)
+
+[node name="col3" parent="player_wheelbarrow_jointed" index="6" unique_id=1635570973]
+transform = Transform3D(-4.3711395e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711395e-08, 7.826393e-06, 0.24862236, -0.7897517)
 
 [editable path="player_wheelbarrow_jointed"]
 [editable path="player_wheelbarrow_jointed/pivot/models/ManCharacterAnimations5"]

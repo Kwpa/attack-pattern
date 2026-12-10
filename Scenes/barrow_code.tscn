@@ -3,20 +3,56 @@
 [ext_resource type="Script" uid="uid://c872s4dywpsfp" path="res://Scripts/barrow_code.gd" id="1_d1pgq"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ugcao"]
+size = Vector3(1, 0.5, 1)
 
-[sub_resource type="BoxMesh" id="BoxMesh_kyeng"]
+[sub_resource type="BoxMesh" id="BoxMesh_d1pgq"]
+size = Vector3(1, 0.5, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mj1sj"]
+size = Vector3(0.16796875, 0.5, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_a0pmq"]
+size = Vector3(0.16796875, 0.5, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ugcao"]
+size = Vector3(0.16796875, 0.5, 1)
 
 [node name="barrow_code" type="Node3D" unique_id=36991765]
 script = ExtResource("1_d1pgq")
 
 [node name="barrow_rb" type="RigidBody3D" parent="." unique_id=948314421]
 collision_layer = 4
+collision_priority = 10.0
+mass = 10.0
+center_of_mass_mode = 1
+center_of_mass = Vector3(0, -0.25, 0)
 lock_rotation = true
 
 [node name="col" type="CollisionShape3D" parent="barrow_rb" unique_id=94999442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_ugcao")
 
-[node name="mesh" type="MeshInstance3D" parent="barrow_rb" unique_id=1475447251]
-mesh = SubResource("BoxMesh_kyeng")
+[node name="mesh" type="MeshInstance3D" parent="barrow_rb/col" unique_id=1665773498]
+mesh = SubResource("BoxMesh_d1pgq")
+
+[node name="col1_remote" type="RemoteTransform3D" parent="barrow_rb/col" unique_id=954268412]
+
+[node name="col2" type="CollisionShape3D" parent="barrow_rb" unique_id=705380826]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.790024e-06, -0.25, -0.41600782)
+shape = SubResource("BoxShape3D_mj1sj")
+
+[node name="mesh" type="MeshInstance3D" parent="barrow_rb/col2" unique_id=347735907]
+mesh = SubResource("BoxMesh_a0pmq")
+
+[node name="col2_remote" type="RemoteTransform3D" parent="barrow_rb/col2" unique_id=265342671]
+
+[node name="col3" type="CollisionShape3D" parent="barrow_rb" unique_id=869680706]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.826393e-06, -0.25, 0.41600782)
+shape = SubResource("BoxShape3D_mj1sj")
+
+[node name="mesh" type="MeshInstance3D" parent="barrow_rb/col3" unique_id=1382755745]
+mesh = SubResource("BoxMesh_ugcao")
+
+[node name="col3_remote" type="RemoteTransform3D" parent="barrow_rb/col3" unique_id=87414906]
 
 [node name="hinge" type="PinJoint3D" parent="." unique_id=2134440729]
