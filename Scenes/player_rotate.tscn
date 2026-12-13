@@ -329,11 +329,11 @@ settings/0/additive = true
 active = false
 
 [node name="Physical Bone root_x" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=2122191143 groups=["bones"]]
-transform = Transform3D(100, -0.000411471, -4.4465425e-05, 4.1073e-11, 10.743913, -99.421165, 0.0004138666, 99.421165, 10.743913, 5.102135e-06, 76.44937, -1.803324)
+transform = Transform3D(100, -0.000411471, -4.4465425e-05, 4.1073e-11, 10.743913, -99.421165, 0.0004138666, 99.421165, 10.743913, 5.1021334e-06, 76.44937, -1.803324)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.7312734e-10, 9.313226e-10, 0.116482645)
-body_offset = Transform3D(100, 0.00029095286, 3.1441712e-05, -7.806256e-18, 10.743911, -99.421165, -0.0002926469, 99.421165, 10.743911, -3.7397276e-06, 11.580841, -1.2514794)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.731451e-10, 9.313226e-10, 0.116482645)
+body_offset = Transform3D(100, 0.00029095286, 3.1441712e-05, -7.806256e-18, 10.743911, -99.421165, -0.0002926469, 99.421165, 10.743911, -3.7397294e-06, 11.580841, -1.2514794)
 gravity_scale = 0.326
 bone_name = "root.x"
 joint_constraints/angular_limit_enabled = false
@@ -348,11 +348,11 @@ transform = Transform3D(0.01, 0, 0, 0, -4.3711387e-10, 0.01, 0, -0.01, -4.371138
 shape = SubResource("CapsuleShape3D_00he6")
 
 [node name="Physical Bone spine_01_x" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1501584741 groups=["bones"]]
-transform = Transform3D(99.99782, -0.66025525, -1.1496604e-07, -0.3903367, -59.11776, -80.653206, 0.53251696, 80.65144, -59.119045, 9.529603e-08, 97.39568, 3.8101099)
+transform = Transform3D(99.997826, -0.66025525, -1.1496604e-07, -0.39033672, -59.11776, -80.653206, 0.53251696, 80.65144, -59.119045, 9.529603e-08, 97.39568, 3.8101099)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.614398e-10, 3.3717328e-08, 0.11612022)
-body_offset = Transform3D(100.00002, 1.4901161e-07, -2.9802322e-08, 0, 0, -100, 0, 100.000015, 3.8146973e-06, 5.9604645e-08, 11.612022, -3.8146973e-06)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.614399e-10, 3.3717335e-08, 0.11612022)
+body_offset = Transform3D(100.000015, 1.4901161e-07, -2.9802322e-08, 2.9802322e-08, 0, -100, 2.9802322e-08, 100.000015, 3.8146973e-06, 5.9604645e-08, 11.612022, -3.8146973e-06)
 gravity_scale = 0.326
 bone_name = "spine_01.x"
 joint_constraints/angular_limit_enabled = false
@@ -367,11 +367,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_84lrc")
 
 [node name="Physical Bone spine_02_x" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1027280309 groups=["bones"]]
-transform = Transform3D(100, 2.3989835e-05, -1.6862577e-07, 2.1531116e-05, -90.056564, -43.47201, -1.0580722e-05, 43.47201, -90.056564, 2.7050135e-07, 111.8092, 21.132517)
+transform = Transform3D(100, 2.3989835e-05, -1.6862487e-07, 2.1531116e-05, -90.056564, -43.47201, -1.0580722e-05, 43.47201, -90.056564, 2.705052e-07, 111.8092, 21.132517)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.959604e-09, 1.7718703e-08, 0.1161213)
-body_offset = Transform3D(100.00001, 1.014032e-07, 1.7644197e-08, 4.0376108e-08, 0, -99.999985, -1.0913936e-11, 100.000015, -1.5258789e-05, 1.9391155e-07, 11.612129, 0)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9596382e-09, 1.7718703e-08, 0.1161213)
+body_offset = Transform3D(100.00001, 1.014032e-07, 1.7642378e-08, 4.0376108e-08, 0, -99.999985, -1.0913936e-11, 100.000015, -1.5258789e-05, 1.9391518e-07, 11.612129, 0)
 gravity_scale = 0.326
 bone_name = "spine_02.x"
 joint_constraints/angular_limit_enabled = false
@@ -386,11 +386,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_1gkgk")
 
 [node name="Physical Bone neck_x" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=670325490 groups=["bones"]]
-transform = Transform3D(-1.3452072, 99.99096, 3.5301202e-06, -5.2593446, -0.07075195, -99.86158, -99.85255, -1.3433453, 5.2598205, 5.0100392e-05, 119.91281, 31.429052)
+transform = Transform3D(-1.3452072, 99.99095, 3.5343112e-06, -5.2593446, -0.07075195, -99.86158, -99.85255, -1.3433453, 5.2598205, 5.0100392e-05, 119.91281, 31.429052)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0931428e-08, -5.016604e-07, 0.030598143)
-body_offset = Transform3D(-1.3828278e-05, 100.00002, 5.155802e-06, 0.00013446808, 5.4612756e-06, -100, -100.000015, -1.347065e-05, -0.00010108948, 5.0008297e-05, 3.0598145, 0)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.093143e-08, -5.016581e-07, 0.030598147)
+body_offset = Transform3D(-1.3828278e-05, 100.00003, 5.148351e-06, 0.00013446808, 5.4612756e-06, -100, -100.000015, -1.335144e-05, -0.00010108948, 5.0008297e-05, 3.0598145, 0)
 gravity_scale = 0.326
 bone_name = "neck.x"
 joint_constraints/angular_limit_enabled = false
@@ -405,11 +405,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_n1xt3")
 
 [node name="Physical Bone shoulder_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1899204341 groups=["bones"]]
-transform = Transform3D(48.409317, -0.09321254, -87.501595, -75.70138, 50.108, -41.93435, 43.88439, 86.54005, 24.186377, 11.090193, 108.82517, 24.140097)
+transform = Transform3D(48.409313, -0.09321254, -87.5016, -75.70138, 50.108, -41.93435, 43.884388, 86.54005, 24.186377, 11.090193, 108.82517, 24.140097)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9606406e-05, 2.9211984e-07, 0.07605676)
-body_offset = Transform3D(99.99999, 2.2888184e-05, 5.722046e-06, 7.6293945e-06, 1.1444092e-05, -99.999985, 0, 99.999985, 1.7166138e-05, 0.002960205, 7.6056747, -3.0517578e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9606406e-05, 2.9212094e-07, 0.07605676)
+body_offset = Transform3D(99.99999, 2.2888184e-05, 5.722046e-06, 6.67572e-06, 1.1444092e-05, -99.999985, 3.8146973e-06, 99.999985, 1.7166138e-05, 0.002960205, 7.6056747, -3.0517578e-05)
 gravity_scale = 0.326
 bone_name = "shoulder.l"
 joint_constraints/angular_limit_enabled = false
@@ -424,11 +424,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_frw52")
 
 [node name="Physical Bone arm_stretch_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1418604089 groups=["bones"]]
-transform = Transform3D(4.241721, 90.617714, -42.076588, -94.32965, 17.510183, 28.201258, 32.92302, 38.49448, 86.22211, 23.141052, 108.388916, 11.2232)
+transform = Transform3D(4.241721, 90.617714, -42.076584, -94.32966, 17.510183, 28.201258, 32.92302, 38.49448, 86.2221, 23.141052, 108.388916, 11.2232)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4715936e-07, 1.108242e-07, 0.12848905)
-body_offset = Transform3D(100.000015, 2.670288e-05, 2.670288e-05, 1.1444092e-05, 0.00023651123, -100.000015, -1.335144e-05, 100.00002, 0.00024032593, -3.8146973e-05, 12.848907, -4.196167e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4470864e-07, 1.157257e-07, 0.12848903)
+body_offset = Transform3D(100.00001, 2.670288e-05, 2.861023e-05, 1.1444092e-05, 0.00023651123, -100.00002, -1.335144e-05, 100.00002, 0.00023651123, -3.8146973e-05, 12.848907, -4.196167e-05)
 gravity_scale = 0.326
 bone_name = "arm_stretch.l"
 joint_constraints/angular_limit_enabled = false
@@ -443,11 +443,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_vdexl")
 
 [node name="Physical Bone forearm_stretch_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=262486033 groups=["bones"]]
-transform = Transform3D(-90.61784, -41.389515, -8.6785, -17.509874, 18.041594, 96.78794, -38.49432, 89.22674, -23.59615, 29.677687, 92.15915, 3.2181122)
+transform = Transform3D(-90.61784, -41.389515, -8.6785, -17.509874, 18.041594, 96.78794, -38.49432, 89.22674, -23.596151, 29.677687, 92.15915, 3.2181122)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.4523656e-07, -1.153242e-07, 0.13024597)
-body_offset = Transform3D(0, 100.000015, -2.861023e-05, -1.9073486e-06, -1.335144e-05, -100.00001, -100.00002, 3.8146973e-06, -8.583069e-06, 1.5258789e-05, 13.024597, -5.340576e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.4523656e-07, -1.2277692e-07, 0.13024597)
+body_offset = Transform3D(0, 100.000015, -2.2888184e-05, -1.9073486e-06, -1.335144e-05, -100.00001, -100.00002, 3.8146973e-06, -8.583069e-06, 1.5258789e-05, 13.024597, -5.340576e-05)
 gravity_scale = 0.326
 bone_name = "forearm_stretch.l"
 joint_constraints/angular_limit_enabled = false
@@ -500,11 +500,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_ujtmk")
 
 [node name="Physical Bone c_index2_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1100112544 groups=["bones"]]
-transform = Transform3D(-28.35478, -22.775768, 93.15188, 41.34634, -90.54945, -9.553935, 86.52449, 35.805893, 35.09204, 26.652689, 66.92043, 13.406085)
+transform = Transform3D(-28.35478, -22.775768, 93.15187, 41.34634, -90.54945, -9.553931, 86.52449, 35.805893, 35.092045, 26.652689, 66.92043, 13.406085)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.4196785e-08, 1.4161174e-07, 0.015345746)
-body_offset = Transform3D(100.000015, 2.0980835e-05, 5.1498413e-05, 3.0517578e-05, 7.1525574e-05, -100, -3.8146973e-06, 100.00002, 7.1525574e-05, 7.6293945e-06, 1.5345745, -1.5258789e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.302599e-08, 1.4161171e-07, 0.015345745)
+body_offset = Transform3D(100.000015, 2.0980835e-05, 4.386902e-05, 3.0517578e-05, 7.1525574e-05, -100.00001, -3.8146973e-06, 100.00002, 7.1525574e-05, 7.6293945e-06, 1.5345745, -1.5258789e-05)
 gravity_scale = 0.326
 bone_name = "c_index2.l"
 joint_constraints/angular_limit_enabled = false
@@ -519,11 +519,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_u1dnu")
 
 [node name="Physical Bone c_middle1_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1265645506 groups=["bones"]]
-transform = Transform3D(-44.90918, -6.5502663, 89.10813, 85.174164, 26.989109, 44.910465, -26.991245, 96.06603, -6.5414534, 29.843637, 66.81416, 11.512182)
+transform = Transform3D(-44.90918, -6.5502663, 89.10814, 85.174164, 26.989109, 44.910465, -26.991245, 96.06603, -6.5414534, 29.843637, 66.81416, 11.512182)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1108429e-07, 4.969601e-09, 0.018284034)
-body_offset = Transform3D(4.7683716e-05, 100.000015, -2.7179718e-05, -5.4836273e-06, -2.7179718e-05, -100, -100.00001, 6.484985e-05, 1.835823e-05, 0, 1.8284035, -1.1444092e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.11781766e-07, 4.795232e-09, 0.018284036)
+body_offset = Transform3D(4.7683716e-05, 100.000015, -2.6226044e-05, -5.4836273e-06, -2.7179718e-05, -99.99999, -100.00001, 6.484985e-05, 1.4543533e-05, 0, 1.8284035, -1.1444092e-05)
 gravity_scale = 0.326
 bone_name = "c_middle1.l"
 joint_constraints/angular_limit_enabled = false
@@ -633,11 +633,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_pgviq")
 
 [node name="Physical Bone c_thumb1_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=492012890 groups=["bones"]]
-transform = Transform3D(-76.0839, -19.20924, 61.985844, 43.97589, 54.980385, 71.01605, -47.7217, 81.29061, -33.383793, 27.761707, 75.13711, 13.297361)
+transform = Transform3D(-76.0839, -19.209246, 61.985844, 43.97589, 54.98038, 71.016045, -47.721695, 81.2906, -33.38378, 27.761707, 75.13711, 13.297361)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3411693e-06, -6.252169e-08, 0.028397901)
-body_offset = Transform3D(100.000015, 1.9073486e-05, -9.6321106e-05, -9.6321106e-05, 9.727478e-05, -100.000015, -4.5776367e-05, 100, 8.583069e-05, 0.00013685226, 2.8397903, 3.8146973e-06)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3411694e-06, -6.25217e-08, 0.028397903)
+body_offset = Transform3D(100.00001, 1.9073486e-05, -9.6321106e-05, -0.0001001358, 9.346008e-05, -100.000015, -4.5776367e-05, 100.00001, 8.583069e-05, 0.00013685226, 2.8397903, 3.8146973e-06)
 gravity_scale = 0.326
 bone_name = "c_thumb1.l"
 joint_constraints/angular_limit_enabled = false
@@ -690,11 +690,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_yokst")
 
 [node name="Physical Bone arm_stretch_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=444970457 groups=["bones"]]
-transform = Transform3D(88.03212, -2.078648, 47.392254, -12.4883, 95.36445, 27.380016, -45.764496, -30.021694, 83.69176, -23.824017, 108.4944, 11.548411)
+transform = Transform3D(88.03212, -2.0786476, 47.392254, -12.4883, 95.36445, 27.380016, -45.764496, -30.021694, 83.69176, -23.824017, 108.4944, 11.548411)
 collision_layer = 4
 joint_type = 3
 joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.386846e-07, 1.4523594e-07, 0.1284881)
-body_offset = Transform3D(9.250641e-05, 100.000015, 5.722046e-06, 3.8146973e-06, 1.9073486e-05, -99.999985, -100, 6.580353e-05, -7.6293945e-06, -1.5258789e-05, 12.848804, -2.2888184e-05)
+body_offset = Transform3D(9.250641e-05, 100.000015, 5.722046e-06, 3.8146973e-06, 1.9073486e-05, -99.999985, -100, 6.67572e-05, -7.6293945e-06, -1.5258789e-05, 12.848804, -2.2888184e-05)
 gravity_scale = 0.326
 bone_name = "arm_stretch.r"
 joint_constraints/angular_limit_enabled = false
@@ -728,11 +728,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_eq6du")
 
 [node name="Physical Bone hand_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1963302242 groups=["bones"]]
-transform = Transform3D(97.62789, -21.639729, -0.71941566, -11.918325, -56.484283, 81.65464, -18.076199, -79.63196, -57.72351, -30.767845, 74.61145, 10.265623)
+transform = Transform3D(97.62789, -21.639729, -0.719415, -11.918325, -56.484283, 81.65464, -18.076199, -79.63196, -57.723503, -30.767845, 74.61145, 10.265623)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1187589e-08, 2.172601e-07, 0.065023765)
-body_offset = Transform3D(14.39222, 96.70529, 20.99877, -2.3841858e-06, 21.219671, -97.7227, -98.95888, 14.064475, 3.0539718, -1.3654404, 6.354294, -0.1985817)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1187589e-08, 2.1446613e-07, 0.065023765)
+body_offset = Transform3D(14.39222, 96.70529, 20.998774, -2.3841858e-06, 21.219671, -97.7227, -98.95888, 14.064475, 3.0539725, -1.3654404, 6.354294, -0.1985817)
 gravity_scale = 0.326
 bone_name = "hand.r"
 joint_constraints/angular_limit_enabled = false
@@ -785,11 +785,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_3xe2y")
 
 [node name="Physical Bone c_middle1_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1647544951 groups=["bones"]]
-transform = Transform3D(-6.6448116, -45.51296, -88.79424, -30.695175, -83.74294, 45.220863, -94.940254, 30.26039, -8.405722, -29.690596, 67.30515, 11.740965)
+transform = Transform3D(-6.6448116, -45.51296, -88.79424, -30.695175, -83.74294, 45.220863, -94.94026, 30.26039, -8.405721, -29.690596, 67.30515, 11.740965)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8758447e-07, 6.3216234e-08, 0.018284075)
-body_offset = Transform3D(99.99999, -3.8146973e-05, 8.106232e-06, -5.722046e-06, 8.058548e-05, -99.99999, 2.670288e-05, 100, 7.1525574e-05, 2.861023e-05, 1.8284073, -7.6293945e-06)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8775884e-07, 6.325983e-08, 0.018284075)
+body_offset = Transform3D(99.999985, -3.8146973e-05, 9.059906e-06, -5.2452087e-06, 8.058548e-05, -99.99999, 2.670288e-05, 100, 7.1287155e-05, 2.861023e-05, 1.8284073, -7.6293945e-06)
 gravity_scale = 0.326
 bone_name = "c_middle1.r"
 joint_constraints/angular_limit_enabled = false
@@ -880,11 +880,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_5646l")
 
 [node name="Physical Bone c_ring2_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=495033760 groups=["bones"]]
-transform = Transform3D(-1.0293888, 78.71745, -61.664444, -12.335612, -61.29663, -78.042015, -99.23091, 6.8033295, 10.341261, -26.79996, 67.833015, 8.686978)
+transform = Transform3D(-1.0293888, 78.71745, -61.664436, -12.335612, -61.29663, -78.042015, -99.23091, 6.8033295, 10.341261, -26.79996, 67.833015, 8.686978)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.630971e-08, -4.6876877e-08, 0.014490199)
-body_offset = Transform3D(100, -1.859665e-05, -1.9073486e-05, -7.6293945e-06, -0.00022697449, -100.00002, 0, 100.00002, -0.00020301342, 1.9073486e-06, 1.4490204, 7.6293945e-06)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.630971e-08, -4.5771362e-08, 0.014490199)
+body_offset = Transform3D(100, -1.859665e-05, -1.9073486e-05, -7.6293945e-06, -0.00022697449, -100.00002, 0, 100.00002, -0.00021064281, 1.9073486e-06, 1.4490204, 7.6293945e-06)
 gravity_scale = 0.326
 bone_name = "c_ring2.r"
 joint_constraints/angular_limit_enabled = false
@@ -899,11 +899,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_uvbde")
 
 [node name="Physical Bone c_thumb1_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=2079660862 groups=["bones"]]
-transform = Transform3D(-19.507532, -76.42586, -61.46988, -57.99846, -41.552486, 70.06832, -79.09257, 49.32018, -36.219948, -27.553932, 75.67758, 13.200558)
+transform = Transform3D(-19.507532, -76.42585, -61.46988, -57.99846, -41.552483, 70.06832, -79.09257, 49.32018, -36.219948, -27.553932, 75.67758, 13.200558)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.66577e-09, 1.0385747e-08, 0.028396001)
-body_offset = Transform3D(1.9073486e-05, 99.999985, -0.0001373291, 2.4795532e-05, -0.00011634827, -99.99998, -100, 1.5258789e-05, -3.0517578e-05, 2.861023e-06, 2.8395996, 0)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.665771e-09, 1.0385747e-08, 0.028396003)
+body_offset = Transform3D(1.9073486e-05, 100, -0.0001373291, 2.4795532e-05, -0.000118255615, -99.99998, -100, 1.1444092e-05, -3.0517578e-05, 2.861023e-06, 2.8395996, 0)
 gravity_scale = 0.326
 bone_name = "c_thumb1.r"
 joint_constraints/angular_limit_enabled = false
@@ -918,11 +918,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_j48r5")
 
 [node name="Physical Bone c_thumb2_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1349145120 groups=["bones"]]
-transform = Transform3D(-66.341255, 21.85559, -71.562355, -64.69075, 31.309187, 69.53303, 37.60244, 92.42331, -6.6323647, -24.763735, 72.672806, 14.325796)
+transform = Transform3D(-66.341255, 21.855589, -71.56235, -64.69075, 31.309187, 69.53302, 37.60244, 92.42331, -6.6323657, -24.763735, 72.672806, 14.325796)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4979678e-08, 9.992002e-07, 0.0145985475)
-body_offset = Transform3D(99.99998, 0, 0.00010895729, 0.000118494034, -0.00017166138, -99.99996, 0, 100, -0.00018119812, 1.9073486e-06, 1.4598541, -9.727478e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5571333e-08, 9.992001e-07, 0.014598545)
+body_offset = Transform3D(99.99998, -3.8146973e-06, 0.00011301041, 0.000118494034, -0.0001707077, -99.99998, 0, 100, -0.00018119812, 1.9073486e-06, 1.4598541, -9.727478e-05)
 gravity_scale = 0.326
 bone_name = "c_thumb2.r"
 joint_constraints/angular_limit_enabled = false
@@ -956,11 +956,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_41fi7")
 
 [node name="Physical Bone leg_stretch_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1209339544 groups=["bones"]]
-transform = Transform3D(47.321346, 86.50315, 16.670172, -72.941765, 27.862913, 62.47525, 49.398266, -41.723644, 76.282036, 25.439919, 22.401964, 4.160706)
+transform = Transform3D(47.321346, 86.50315, 16.67017, -72.941765, 27.862913, 62.475246, 49.398266, -41.723644, 76.28203, 25.439919, 22.401962, 4.1607046)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5422108e-07, -1.4393785e-07, 0.20445955)
-body_offset = Transform3D(100.000046, 1.1444092e-05, 2.2888184e-05, 7.6293945e-06, -2.861023e-05, -99.99955, -1.7166138e-05, 99.999985, -2.2888184e-05, 2.0742416e-05, 20.445862, 1.9073486e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8954054e-07, -1.400381e-07, 0.20445953)
+body_offset = Transform3D(100.000046, 1.1444092e-05, 3.4332275e-05, 7.6293945e-06, -2.861023e-05, -99.99956, -1.7166138e-05, 99.999985, -2.4795532e-05, 2.193451e-05, 20.445864, 1.9073486e-05)
 gravity_scale = 0.326
 bone_name = "leg_stretch.l"
 joint_constraints/angular_limit_enabled = false
@@ -975,11 +975,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_coes1")
 
 [node name="Physical Bone foot_l" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=935543430 groups=["bones"]]
-transform = Transform3D(-94.50096, 5.112587, -32.30216, -11.205159, 87.73073, 46.666523, 30.724783, 47.719826, -82.3335, 25.37311, 4.972999, -4.129727)
+transform = Transform3D(-94.50096, 5.1125875, -32.30216, -11.205159, 87.73073, 46.666523, 30.724783, 47.719826, -82.333496, 25.37311, 4.972999, -4.129727)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.411841e-09, -4.7387536e-07, 0.08820503)
-body_offset = Transform3D(100.00006, -8.583069e-06, -9.536743e-06, -4.386902e-05, 0.00017166138, -100.00073, 6.67572e-06, 99.99948, 0.0005264282, 0, 8.820567, 9.536743e-07)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.411846e-09, -4.6714578e-07, 0.08820503)
+body_offset = Transform3D(100.00006, -7.6293945e-06, -9.536743e-06, -4.386902e-05, 0.00017166138, -100.000725, 6.67572e-06, 99.99948, 0.0005187988, 0, 8.820567, 9.536743e-07)
 gravity_scale = 0.326
 bone_name = "foot.l"
 joint_constraints/angular_limit_enabled = false
@@ -994,11 +994,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_p8xoi")
 
 [node name="Physical Bone thigh_stretch_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=772068855 groups=["bones"]]
-transform = Transform3D(7.94186, -87.36805, 47.997406, -59.414257, 34.513683, 72.65502, -80.042946, -34.287464, -49.168045, -19.292358, 50.027786, 9.4913845)
+transform = Transform3D(7.94186, -87.36806, 47.997402, -59.414257, 34.513683, 72.65502, -80.042946, -34.287468, -49.168045, -19.292358, 50.027786, 9.4913845)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5002599e-08, -8.774535e-08, 0.20426348)
-body_offset = Transform3D(99.99954, 7.6293945e-06, 4.9591064e-05, 5.340576e-05, 8.392334e-05, -99.99999, -1.9073486e-06, 100, 8.9645386e-05, -7.6293945e-06, 20.426346, -9.536743e-06)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5002597e-08, -7.9953324e-08, 0.20426348)
+body_offset = Transform3D(99.99954, 5.722046e-06, 4.9591064e-05, 5.340576e-05, 8.201599e-05, -99.99999, -1.9073486e-06, 99.99999, 8.583069e-05, -7.6293945e-06, 20.426346, -9.536743e-06)
 gravity_scale = 0.326
 bone_name = "thigh_stretch.r"
 joint_constraints/angular_limit_enabled = false
@@ -1013,11 +1013,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_niqah")
 
 [node name="Physical Bone leg_stretch_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1945402352 groups=["bones"]]
-transform = Transform3D(48.444214, -87.368, -4.4711394, 68.19631, 34.513824, 64.48302, -54.79436, -34.28744, 76.3017, -28.182337, 22.002909, 3.9340398)
+transform = Transform3D(48.444214, -87.368004, -4.471143, 68.19631, 34.513824, 64.48302, -54.79436, -34.287445, 76.3017, -28.182337, 22.002909, 3.9340398)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.078603e-08, -1.4748467e-08, 0.20445868)
-body_offset = Transform3D(99.999985, -7.8201294e-05, 6.866455e-05, 3.8146973e-06, -1.335144e-05, -99.99953, 7.43866e-05, 100, -1.1444092e-05, -5.9604645e-06, 20.445776, 3.8146973e-06)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.078605e-08, -1.0848732e-08, 0.20445874)
+body_offset = Transform3D(99.999985, -7.6293945e-05, 6.866455e-05, 3.8146973e-06, -1.335144e-05, -99.99953, 7.43866e-05, 99.999985, -1.335144e-05, -5.9604645e-06, 20.445776, 3.8146973e-06)
 gravity_scale = 0.326
 bone_name = "leg_stretch.r"
 joint_constraints/angular_limit_enabled = false
@@ -1032,11 +1032,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.496911e-10, 0.01, 0, -0.008, -4.371138
 shape = SubResource("CapsuleShape3D_pqvsn")
 
 [node name="Physical Bone foot_r" type="PhysicalBone3D" parent="pivot/models/ManCharacterAnimations5/root/Skeleton3D/PhysicalBoneSimulator3D" unique_id=2112193001 groups=["bones"]]
-transform = Transform3D(-93.24427, -12.879426, 33.758354, 4.576617, 88.46862, 46.39351, -35.840767, 44.80428, -81.90249, -30.824465, 4.781134, -4.423727)
+transform = Transform3D(-93.24428, -12.879425, 33.758347, 4.576616, 88.46862, 46.393505, -35.84076, 44.80428, -81.90248, -30.824465, 4.781134, -4.423727)
 collision_layer = 4
 joint_type = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.795632e-08, -2.761793e-07, 0.08820494)
-body_offset = Transform3D(99.99999, 0.00011444092, 6.67572e-05, 0.00013160706, 2.2888184e-05, -100.00082, 3.8146973e-05, 99.9997, 0.00035095215, 1.9073486e-06, 8.820566, -3.33786e-06)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.300346e-08, -2.728145e-07, 0.088204935)
+body_offset = Transform3D(99.99999, 0.00011253357, 7.247925e-05, 0.0001373291, 2.2888184e-05, -100.000824, 4.005432e-05, 99.9997, 0.00034713745, 1.9073486e-06, 8.820566, -3.33786e-06)
 gravity_scale = 0.326
 bone_name = "foot.r"
 joint_constraints/angular_limit_enabled = false
