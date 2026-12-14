@@ -1,8 +1,7 @@
 [gd_scene format=3 uid="uid://bfiscgliiso23"]
 
-[ext_resource type="Script" uid="uid://dncy72he358ea" path="res://Scripts/speed_ramp.gd" id="1_8gbba"]
+[ext_resource type="PackedScene" uid="uid://bhlp0uxt50p5q" path="res://Scenes/player_raycast.tscn" id="2_8gbba"]
 [ext_resource type="Script" uid="uid://ce0nnq2bgc5wl" path="res://Scripts/free_look_camera.gd" id="2_bo1nx"]
-[ext_resource type="PackedScene" uid="uid://ljrbamelikn2" path="res://Scenes/player_coupling.tscn" id="2_kry3j"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kyeng"]
 size = Vector3(1000, 2, 1000)
@@ -18,9 +17,6 @@ size = Vector3(5, 1, 50)
 
 [sub_resource type="BoxMesh" id="BoxMesh_jjgbg"]
 size = Vector3(5, 1, 50)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_ugcao"]
-size = Vector3(5.0927734, 4.2407227, 24.30957)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8gbba"]
 
@@ -56,16 +52,6 @@ transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0)
 layers = 3
 mesh = SubResource("BoxMesh_jjgbg")
 
-[node name="area" type="Area3D" parent="env/ramp" unique_id=880065347]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.809901)
-script = ExtResource("1_8gbba")
-force = 4.0
-disabled = true
-
-[node name="area_force_col" type="CollisionShape3D" parent="env/ramp/area" unique_id=1844849371]
-transform = Transform3D(1, 0, 0, 0, 1.0000012, 2.9802322e-08, 0, -2.9802322e-08, 1.0000012, 0, 1.6203647, -1.9073486e-06)
-shape = SubResource("BoxShape3D_ugcao")
-
 [node name="ramp3" type="RigidBody3D" parent="env" unique_id=1839086339]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.016314, 0, -4.123537)
 collision_mask = 7
@@ -96,16 +82,6 @@ transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0)
 layers = 3
 mesh = SubResource("BoxMesh_jjgbg")
 
-[node name="area" type="Area3D" parent="env/ramp2" unique_id=874733927]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.809901)
-script = ExtResource("1_8gbba")
-force = 4.0
-disabled = true
-
-[node name="area_force_col" type="CollisionShape3D" parent="env/ramp2/area" unique_id=1205139395]
-transform = Transform3D(1, 0, 0, 0, 1.0000012, 2.9802322e-08, 0, -2.9802322e-08, 1.0000012, 0, 1.6203647, -1.9073486e-06)
-shape = SubResource("BoxShape3D_ugcao")
-
 [node name="light" type="DirectionalLight3D" parent="env" unique_id=1093725824]
 transform = Transform3D(-0.6569059, -0.7455348, 0.112483814, 0.60837734, -0.43599817, 0.6631611, -0.4453669, 0.50406706, 0.7399762, 0, 5.3136864, 4.8556213)
 shadow_enabled = true
@@ -124,8 +100,7 @@ transform = Transform3D(68.72952, 0, 0, 0, 17.770538, 0, 0, 0, 67.01308, -155.16
 
 [node name="playable_characters" type="Node" parent="." unique_id=275531727]
 
-[node name="player_coupling" parent="playable_characters" unique_id=1967834574 instance=ExtResource("2_kry3j")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.81284916, 0)
+[node name="player_raycast" parent="playable_characters" unique_id=2118199326 instance=ExtResource("2_8gbba")]
 
 [node name="enemies" type="Node" parent="." unique_id=29728881]
 
@@ -136,8 +111,3 @@ transform = Transform3D(-0.021934224, 0.30455008, -0.95224375, 0, 0.95247287, 0.
 script = ExtResource("2_bo1nx")
 
 [node name="items" type="Node" parent="." unique_id=1841722751]
-
-[connection signal="body_entered" from="env/ramp/area" to="env/ramp/area" method="_on_body_entered"]
-[connection signal="body_exited" from="env/ramp/area" to="env/ramp/area" method="_on_body_exited"]
-[connection signal="body_entered" from="env/ramp2/area" to="env/ramp2/area" method="_on_body_entered"]
-[connection signal="body_exited" from="env/ramp2/area" to="env/ramp2/area" method="_on_body_exited"]

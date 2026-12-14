@@ -19,6 +19,9 @@ var apply_extra_force := false
 
 @export var debug := false
 
+@export var debug_velocity_ray := false
+@export var debug_slope_ray := false
+
 @export var start_ragdoll := false
 var ragdoll := false
 
@@ -116,8 +119,7 @@ func _physics_process(delta):
 	var player_movement := Input.get_vector("move_left", "move_right", "move_forward", "move_backward")
 	direction = Vector3(player_movement.x, 0, player_movement.y).rotated(Vector3.UP, $outer_gimbal.rotation.y)
 	
-	if player_movement.length() > 0:
-		can_player_move = true
+	if player_movement.length() > 0:		can_player_move = true
 	else:
 		can_player_move = false
 
@@ -131,7 +133,8 @@ func _physics_process(delta):
 		var up = Vector3.UP
 		var right = normal.cross(up)
 		var slope = right.cross(normal)
-		DebugDraw3D.draw_arrow(global_position + Vector3(0,0.3,0), global_position + Vector3(0,0.3,0) + slope * 1.0)
+		if debug_slope_ray:
+			DebugDraw3D.draw_arrow(global_position + Vector3(0,0.3,0), global_position + Vector3(0,0.3,0) + slope * 1.0)
 		slope_modify = rad_to_deg(acos(normal.dot(up)))
 
 	if direction != Vector3.ZERO:
@@ -161,11 +164,18 @@ func _physics_process(delta):
 	# Vertical Velocity
 	if not is_on_floor(): # If in the air, fall towards the floor and maintain previous velocity. Literally gravity
 		target_velocity.y = target_velocity.y - (fall_acceleration * delta)
+	else:
+		target_velocity.y = 0.0
 
 	# Moving the Character
 	if apply_extra_force:
 		target_velocity = velocity.move_toward(speed*extra_force, delta)
 	velocity = target_velocity
+	if debug_velocity_ray:
+		DebugDraw3D.config.geometry_render_layers = 2
+		DebugDraw3D.draw_arrow(global_position + Vector3(0,2,0), global_position + Vector3(0,2,0) + velocity*0.02,Color.CYAN,0.2)
+	else:
+		DebugDraw3D.config.geometry_render_layers = 1
 	move_and_slide()
 	
 	
